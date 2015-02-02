@@ -1,5 +1,3 @@
-# What makes this package special?
-
 There are three major ways you can experience Aardwolf:
   1. With basic telnet
   2. With a special client that sucks far less than basic telnet

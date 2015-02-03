@@ -30,11 +30,11 @@ The process for adding these is as follows:
 ```
 <aliases>
     <alias
-        match="#alias {*} {*}"
-        enabled="y"
-        group="special_convenience_aliases"
-        send_to="12"
-        sequence="100"
+     match="#alias {*} {*}"
+     enabled="y"
+     group="special_convenience_aliases"
+     send_to="12"
+     sequence="100"
     >
         <send>
             require "addxml"
@@ -53,11 +53,11 @@ The process for adding these is as follows:
     </alias>
 
     <alias
-        match="#trigger {*} {*}"
-        enabled="y"
-        group="special_convenience_aliases"
-        send_to="12"
-        sequence="100"
+     match="#trigger {*} {*}"
+     enabled="y"
+     group="special_convenience_aliases"
+     send_to="12"
+     sequence="100"
     >
         <send>
             require "addxml"  -- addxml extension

@@ -36,4 +36,4 @@ You may also want to read the relevant documentation:
 ## I tried assigning a macro to F1, but that just brings up the Windows Help App
 See this FAQ entry about how to fix that:
 
-<https://code.google.com/p/aardwolfclientpackage/wiki/FAQ#How_do_I_disable_F1_as_being_the_help_macro?>
+[[How do I disable F1 as being the Help macro?|FAQ#How-do-i-disable-f1-as-being-the-help-macro?]]

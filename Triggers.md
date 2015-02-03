@@ -43,4 +43,4 @@ See this forum post explaining how to translate the zMUD/CMUD multi-state trigge
 ## zMUD lets me add triggers from the input bar. How do I do that in MUSHclient?
 
 See the guide page on that subject here:
-[[Command-Line-Aliase-And-Triggers]]
+[[Command Line Aliases And Triggers]]

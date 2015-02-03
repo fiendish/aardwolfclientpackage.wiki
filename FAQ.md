@@ -14,11 +14,11 @@ All of the options under this menu will just bring up different sections of the 
 
 ## How do I write Triggers, Aliases, or Macros?
 
-[[Click here to visit the page on writing triggers.|Triggers]]
+[[Click here to visit the page on writing triggers.|Writing Triggers]]
 
-[[Click here to visit the page on writing aliases.|Aliases]]
+[[Click here to visit the page on writing aliases.|Writing Aliases]]
 
-[[Click here to visit the page on writing macros.|Macros]]
+[[Click here to visit the page on writing macros.|Writing Macros]]
 
 ## How do I save a plugin from the MUSHclient forums?
 

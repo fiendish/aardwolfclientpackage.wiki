@@ -2,7 +2,7 @@ Something that confuses many people is that there are different kinds of variabl
 
 Watch the video in this thread to understand how to use the different types of variables in MUSHclient.
 
-<http://www.gammon.com.au/forum/?id=10863>
+<http://mushclient.com/forum/?id=10863>
 
 See also...
 

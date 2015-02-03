@@ -28,15 +28,15 @@ The process for adding these is as follows:
 
 1. Select all of the text in the box below and copy it. Typically this is done either with Ctrl+C or by right-clicking on the selected text and choosing "Copy".
 
-    \<aliases>
+    \<aliases\>
         \<alias
             match="#alias {*} {*}"
             enabled="y"
             group="special_convenience_aliases"
             send_to="12"
             sequence="100"
-        >
-            \<send>
+        \>
+            \<send\>
                 require "addxml"
 
                 addxml.alias {  

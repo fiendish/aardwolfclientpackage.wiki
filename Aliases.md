@@ -9,7 +9,7 @@ Scripting is a complicated subject that has been addressed by documentation for 
   * [Scripting function list](http://www.mushclient.com/scripts/doc.php?general=function_list)
   * [Complete online documentation for MUSHclient](http://www.mushclient.com/scripts/doc.php)
 
-## zMUD lets me add aliases from the input bar. How do I do that in MUSHclient? =
+## zMUD lets me add aliases from the input bar. How do I do that in MUSHclient?
 
 See the guide page on that subject here:
 

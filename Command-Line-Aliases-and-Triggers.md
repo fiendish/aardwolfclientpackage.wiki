@@ -38,7 +38,6 @@ The process for adding these is as follows:
         >
             <send>
                 require "addxml"
-
                 addxml.alias {  
                     match = "%1", 
                     send = "%2",
@@ -47,11 +46,9 @@ The process for adding these is as follows:
                     send_to = 10,
                     group = "command_line_aliases"
                 }
-
                 ColourNote ("white", "green", "Added alias to match on '%1', sending '%2'")
             </send>
         </alias>
-
         <alias
             match="#trigger {*} {*}"
             enabled="y"
@@ -61,7 +58,6 @@ The process for adding these is as follows:
         >
             <send>
                 require "addxml"  -- addxml extension
-
                 addxml.trigger {
                     match = "%1", 
                     send = "%2",
@@ -70,11 +66,11 @@ The process for adding these is as follows:
                     send_to = 10,
                     group = "command_line_triggers"
                 }
-
                 ColourNote ("white", "green", "Added trigger to match on '%1', sending '%2'")
             </send>
         </alias>
     </aliases>
+
 
 2. Go back to MUSHclient and bring up the Aliases configuration screen by pressing Shift+Ctrl+9 or by going to Game->Configure->Aliases... as shown above.
 

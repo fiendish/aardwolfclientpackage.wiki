@@ -1,4 +1,4 @@
-## How do I easily convert all my scripts to work in MUSHclient? =
+## How do I easily convert all my scripts to work in MUSHclient?
 
 Easily? Well it's not necessarily that simple. 
 

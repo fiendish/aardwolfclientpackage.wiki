@@ -89,7 +89,7 @@ The process for adding these is as follows:
 
 You should now have both aliases in place. Click OK to go back to the game.
 
-## Now how do I use these aliases?
+## How do I use these aliases?
 
 Say you want to make an alias where the pattern is:
 

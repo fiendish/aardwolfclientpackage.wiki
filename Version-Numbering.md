@@ -1,6 +1,6 @@
 ## Someone asked me what version of the package I have. How can I tell?
 
-Versions after r768 have a `checkversion` alias that will print out the package version for you.
+( Versions after r768 have a `checkversion` alias that will print out the package version for you. )
 
 If you want to make sure to get the best assistance possible, when asking for help with the client be sure to include what "snapshot" version you're using.
 

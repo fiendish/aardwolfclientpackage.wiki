@@ -25,7 +25,7 @@ The more flexible way to create macros is through a scripting feature called Acc
 
 The MUSHclient FAQ has an entry on creating accelerators that you should read here:
 
-<http://www.mushclient.com/forum/?id=7794#39>
+<http://mushclient.com/forum/?id=7794#39>
 
 You may also want to read the relevant documentation:
 

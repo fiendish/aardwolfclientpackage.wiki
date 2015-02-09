@@ -89,7 +89,8 @@ The channel capture miniwindow, through the magic of awesomeness, supports selec
 
 There is a function in the plugin, called `storeFromOutside` that makes it easy to log arbitrary lines of colored text in the communication log window. You use it via the `CallPlugin()` access function, with input of a string with embedded Aardwolf color codes (example below).
 
-For documentation on `CallPlugin()`, see http://mushclient.com/scripts/doc.php?function=CallPlugin
+For documentation on `CallPlugin()`, see 
+http://mushclient.com/scripts/doc.php?function=CallPlugin
 
 Example:
 `CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO")`

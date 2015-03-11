@@ -7,7 +7,7 @@ Updating the screen in MUSHclient is a tricky art that involves juggling perform
 
   * Calls to Redraw() may not get addressed soon enough due to heavy plugin processing.
   * Calls to Repaint() will always get addressed immediately, even if Repaint was already just called a single millisecond before.
-  * Calls to Repaint() have performance consequences, slowing down the operation of MUSHclient if used too frequently.
+  * Calls to Repaint() have performance consequences, slowing down the operation of MUSHclient if used too frequently. If a dozen plugins all call Repaint at the same time, the client bogs down unnecessarily.
 
 This is explained in the documentation for [Redraw](http://mushclient.com/scripts/doc.php?function=Redraw) and [Repaint](http://mushclient.com/scripts/doc.php?function=Repaint)...
 

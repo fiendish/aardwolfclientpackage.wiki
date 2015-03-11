@@ -1,4 +1,4 @@
-The following plugins are absolutely required for other included plugins to work correctly. You should never remove them.
+**The following plugins are absolutely required for other included plugins to work correctly. You should never remove them.**
 
 ### [[GMCP Handler]]
 Receives GMCP information from the game and transmits it to other plugins.

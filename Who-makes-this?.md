@@ -8,7 +8,7 @@ MUSHclient itself was written by Nick Gammon. ([Click here to visit the MUSHclie
 
 There are three ways you can do this. In order of increasing probability of success, they are:
 
-  1. finger Fiendish to find my email address
+  1. finger Fiendish to find my email address and then write an email
   2. tech I have a question that only Fiendish can answer
   3. tell Fiendish Hey, I'm using aard mushclient snapshot r\<number_goes_here\> and I'd like to know...
   4. board personal;note write Fiendish

@@ -110,7 +110,7 @@ For more information on this see the page for [[Bigmap display]].
 
 ### Can I block dangerous routes?
 
-You can achieve this by assigning level locks to dangerous exits. To assign a level lock to an exit, right click on the "from" room (all exits are defined as being _from_ one room _to_ another) and choose *Change Exit Level Lock*.
+You can achieve this by assigning level locks to dangerous exits. To assign a level lock to an exit, right click on the "from" room (all exits are defined as being _from_ one room _to_ another) and choose **Change Exit Level Lock**.
 
 [[images/gmcpmapperexitlockmenu.png]]
 
@@ -133,9 +133,9 @@ Locked exits display in the mapper in red instead of white.
 Understanding what this does:
 Sometimes the shortest path from where you are to where you want to go starts with entering a portal, but you happen to be in a noportal room so that just won't work. Likewise, maybe the shortest path starts with a 'home' or 'recall' command, but you happen to be in a norecall room. When configured correctly the mapper can find the nearest walkable room that allows you to escape the prison and, if necessary, bounce through a portal to get to recall or bounce through recall to get to a portal destination.
 
-  * *portalrecall* - Tells the mapper that a particular 'mapper portals' entry  won't work in a norecall room because it uses the home or recall commands.
-  * *bouncerecall* - Bounce through this 'portalrecall' flagged mapper-portal in the scenario where the shortest path wants to enter a portal but you are in a noportal room.
-  * *bounceportal* - Bounce through this non-recall mapper-portal in the scenario where the shortest path wants to recall or home but you are in a norecall room.
+  * **portalrecall** - Tells the mapper that a particular 'mapper portals' entry  won't work in a norecall room because it uses the home or recall commands.
+  * **bouncerecall** - Bounce through this 'portalrecall' flagged mapper-portal in the scenario where the shortest path wants to enter a portal but you are in a noportal room.
+  * **bounceportal** - Bounce through this non-recall mapper-portal in the scenario where the shortest path wants to recall or home but you are in a norecall room.
 
 The steps for using the portalrecall, bouncerecall, and bounceportal commands may not be immediately obvious to everyone. Follow this example for configuring the mapper to robustly handle finding paths from noportal and norecall rooms.
 
@@ -168,14 +168,14 @@ If the backup runs successfully you will see a message like:
 [[images/backupmsg.png]]
 
 If for some reason the backup or integrity check fails, you will see a message like one of the following:<BR>
-    *FAILED INTEGRITY CHECK*<BR>
-    *ERROR executing system command:*<BR>
-    *ERROR (###) trying to copy database from `_____` to `_____`*<BR>
+    **FAILED INTEGRITY CHECK**<BR>
+    **ERROR executing system command:**<BR>
+    **ERROR (`###`) trying to copy database from `_____` to `_____`**<BR>
 or...well...pretty much anything else that looks bad and is obviously not a success message.
 
 _If you ever see one of these error messages you may need to restore from a backup copy as described below._
 
-If you see *ERROR (###) trying to `CreateDirectory`: `_____`* then the mapper tried and failed to make the db_backups folder. You should fix the cause for this. It means you have MUSHclient in a place where, for some reason, it doesn't have access to make new folders.
+If you see **ERROR (`###`) trying to CreateDirectory: `_____`** then the mapper tried and failed to make the db_backups folder. You should fix the cause for this. It means you have MUSHclient in a place where, for some reason, it doesn't have access to make new folders.
 
 If you like living life on the edge, you can disable automatic backups by using the command
 
@@ -196,7 +196,7 @@ First, quit MUSHclient. You should never rename or move around files while MUSHc
 
 Then get rid of the damaged database files. These should be named Aardwolf.db (or something_else.db if you've done something silly like making a new world file). The key to finding the right file is that the name of the database is the same as the world file that you use to connect to Aardwolf. The name of the default world file that everyone starts with in the Aardwolf MUSHclient Package is, conveniently, "Aardwolf". This makes the default mapper database file Aardwolf.db. So go find that file and delete it. You should also look for files named like Aardwolf.db-shm and Aardwolf.db-wal and delete those too if you find them.
 
-Then look inside the *db\_backups* folder of your MUSHclient directory. You should find a collection of files with names that look like "blahblah\_Automatic" and "blahblah\_Automatic\_old" and "blahblah\_Automatic_older", etc.
+Then look inside the **db\_backups** folder of your MUSHclient directory. You should find a collection of files with names that look like "blahblah\_Automatic" and "blahblah\_Automatic\_old" and "blahblah\_Automatic_older", etc.
 
 [[images/backup_files.png]]
 

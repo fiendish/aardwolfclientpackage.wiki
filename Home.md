@@ -6,7 +6,7 @@ This guide should make the transition a little bit easier for those who have eit
 
 Content headers for the guide are in the sidebar on the right. Please click on them. -->
 
-If you think there should be something in this guide that isn't here, or if you think the wording should be changed for clarity, or if you have any other comments for any reason, contact me and let me know! My username is Fiendish in the game. I maintain this website and the plugin code for the package, and I want to help you.
+If you think there should be something in this guide that isn't here, or if you think the wording should be changed for clarity, or if you have any other comments for any reason, contact me and let me know! My username is Fiendish in the game. I maintain this page and the plugin code for the package, and I want to help you.
 
 For questions, comments, and suggestions about this guide or questions and comments about the Aardwolf MUSHclient Package software other than bug reports or feature requests, see: [ [[Who makes this?]] ].
 

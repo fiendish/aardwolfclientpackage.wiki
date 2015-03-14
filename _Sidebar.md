@@ -1,3 +1,4 @@
+Project Details
 * [Introduction](Home)
 * [[Why Should I Use This?]]
 * [[Teach me about miniwindows!]]

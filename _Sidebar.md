@@ -1,0 +1,38 @@
+* [Introduction](Home)
+* [[Why Should I Use This?]]
+* [[Teach me about miniwindows!]]
+* [[Upgrading]]
+* [[Mac and Linux]]
+* [[Version Numbering]]
+* [[Who makes this?]]
+
+Guide/FAQs
+* [[FAQ]]
+* [[Writing Aliases]]
+* [[Writing Macros]]
+* [[Writing Triggers]]
+* [[Using Variables]]
+* [[Command Line Aliases and Triggers]]
+* [[Converting Scripts]]
+
+Featured Plugins
+* [[ASCII automap]]
+* [[GMCP driven world mapper]]
+* [[Communication log window]]
+* [[Copy with color codes]]
+* [[Group monitor window]]
+* [[Health bars]]
+* [[Stats window]]
+* [[Bigmap display]]
+* [[Tick timer]]
+* [[Main output layout]]
+* [[New user welcome]]
+* [[Automatic update checker]]
+
+Required Plugins (do not uninstall)
+* [[GMCP Handler]]
+* [[Miniwindow Z Order Monitor]]
+* [[Repaint Buffer]]
+
+Useful Other Bits
+* [[Color Functions]]

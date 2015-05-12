@@ -29,52 +29,58 @@ The process for adding these is as follows:
 1. Select all of the text in the box below and copy it. Typically this is done either with Ctrl+C or by right-clicking on the selected text and choosing "Copy".
 ```
 <aliases>
-    <alias
-     match="#alias {*} {*}"
-     enabled="y"
-     group="special_convenience_aliases"
-     send_to="12"
-     sequence="100"
-    >
-        <send>
-            require "addxml"
+  <alias
+   match="#alias {*} {*}"
+   enabled="y"
+   group="special_convenience_aliases"
+   send_to="12"
+   ignore_case="y"
+   sequence="100"
+  >
+  <send>require "addxml"  -- addxml extension
 
-            addxml.alias {  
-                match = "%1", 
-                send = "%2",
-                sequence = 100,
-                enabled = true,
-                send_to = 10,
-                group = "command_line_aliases"
-            }
+-- add the alias
 
-            ColourNote ("white", "green", "Added alias to match on '%1', sending '%2'")
-        </send>
-    </alias>
+addxml.alias {
+  name = "command_line_alias_" .. string.gsub(Base64Encode("%1"), "=", ""), 
+  match = "%1",
+  send = "%2",
+  sequence = 100,
+  enabled = true,
+  send_to = 10,
+  group = "command_line_aliases"
+             }
 
-    <alias
-     match="#trigger {*} {*}"
-     enabled="y"
-     group="special_convenience_aliases"
-     send_to="12"
-     sequence="100"
-    >
-        <send>
-            require "addxml"  -- addxml extension
+ColourNote ("white", "green", "Added alias to match on '%1', sending '%2'")
+  </send>
+  </alias>
+  <alias
+   match="#trigger {*} {*}"
+   enabled="y"
+   group="special_convenience_aliases"
+   send_to="12"
+   ignore_case="y"
+   sequence="100"
+  >
+  <send>require "addxml"  -- addxml extension
 
-            addxml.trigger {
-                match = "%1", 
-                send = "%2",
-                sequence = 100,
-                enabled = true,
-                send_to = 10,
-                group = "command_line_triggers"
-            }
+-- add the trigger 
 
-            ColourNote ("white", "green", "Added trigger to match on '%1', sending '%2'")
-        </send>
-    </alias>
+addxml.trigger {
+  name = "command_line_trigger_" .. string.gsub(Base64Encode("%1"), "=", ""), 
+  match = "%1", 
+  send = "%2",
+  sequence = 100,
+  enabled = true,
+  send_to = 10,
+  group = "command_line_triggers"
+               }
+
+ColourNote ("white", "green", "Added trigger to match on '%1', sending '%2'")
+  </send>
+  </alias>
 </aliases>
+
 ```
 
 

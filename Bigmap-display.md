@@ -65,3 +65,17 @@ The same options in the right-click menu look like this:
 The message is only there as a precaution, since the plugin should take care of this for you automatically. But if the message persists, just do what it says.
 
 Explanation: Before you can see the pretty continent picture like shown above, the plugin has to generate it based on the bigmap information from the game. This is how we do that.
+
+## Custom Bigmap Images
+You can use your own image files for the continents. The bigmap will load your images and display them with the actual area exit positions from the MUD marked on them (so make sure your dimensions are accurate!).
+Images must be in PNG format and placed in the `worlds/plugins/images/` directory with the following file names:
+
+| Continent        | File name              |
+|------------------|------------------------|
+| Mesolar          | bigmap_continent_0.png |
+| Southern Ocean   | bigmap_continent_1.png |
+| Gelidus          | bigmap_continent_2.png |
+| Abend            | bigmap_continent_3.png |
+| Alagh            | bigmap_continent_4.png |
+| Uncharted Ocean  | bigmap_continent_5.png |
+| Vidblain         | bigmap_continent_6.png |

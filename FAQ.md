@@ -72,9 +72,9 @@ Check "Copy selection to Clipboard".
 
 ### Can I get Aardwolf color codes with that?
 
-Nope. Sorry. But see the page on [[the included plugin for copying with color codes|ColorCopy]].
+Nope. Sorry. But see the page on [[the included plugin for copying with color codes|Copy-with-color-codes]].
 
-## How do I disable F1 as being the help macro? ==
+## How do I disable F1 as being the help macro?
 
 That's stored in a different place than most configuration settings.
 Go to File->Global Preferences... and click on the General tab. Then check the box for "F1, F6 are macros". This will also let you use F1 as your own custom macro if you want.
@@ -85,7 +85,7 @@ Go to File->Global Preferences... and click on the General tab. Then check the b
 
 ## Where is the main output scroll bar? I can't find it!
 
-[[See the answer to this question here.|Layout#where-is-the-scroll-bar?]]
+[[See the answer to this question here.|Main-output-layout#where-is-the-scroll-bar]]
 
 ## I don't like that the input bar automatically resizes. How do I change that?
 
@@ -117,7 +117,7 @@ For more details on these and other secret configuration options, see this page:
 ## How do I lock my layout so that I don't accidentally drag my miniwindows out of place?
 See here for details on that feature of the layout plugin:
 
-[[Layout#how-do-i-lock-my-layout?]]
+[[Main-output-layout#how-do-i-lock-my-layout]]
 
 ## How do I remove or change the Aardwolf logo background image in the main output?
 The image file being used is `MUSHclient/worlds/plugins/images/aardbg13.png`

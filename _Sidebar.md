@@ -6,6 +6,7 @@ Project Details
 * [[Mac and Linux]]
 * [[Version Numbering]]
 * [[Who makes this?]]
+* [[License And Other Misc Project Info]]
 
 Guide/FAQs
 * [[FAQ]]

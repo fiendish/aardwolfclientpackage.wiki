@@ -49,7 +49,7 @@ See the guide page on that subject here:
 
 The short answer is that you can't, but you can do something else.
 
-First a 1 minute lesson on GMCP in MUSHclient:
+First a 2 minute lesson on GMCP in MUSHclient (If you don't care to understand how GMCP works, skip down to the section [GMCP How-To](#GMCP How-To)):
 
 GMCP is just a special case of what are called "[subnegotiations](https://tools.ietf.org/html/rfc854)" in the Telnet data stream. Any time the server sends you `[0xFF 0xFA]` (IAC SB) and then an option code number and then some data and then `[0xFF 0xF0]` (IAC SE), that is called a subnegotiation and the data is treated differently. GMCP is just what we call it when the server uses 201 for the option code and then formats the embedded data in a predictable way. MUSHclient enables receipt and handling for subnegotiations, but it still does not natively understand the GMCP option code or formatting without help from the [[GMCP Handler|GMCP-Handler]] plugin which is an interpreter plugin provided here. 
 
@@ -61,6 +61,7 @@ All "subnegotiation" messages in MUSHclient get consumed by the GMCP Handler plu
 
 When a char.status comes through, for example, it says "Hey everyone I got a new char.status". It does this using the BroadcastPlugin function.
 
+#### GMCP How-To
 In any plugin that wants to know when GMCP data has arrived, you can add a function called OnPluginBroadcast that will get called automatically any time another plugin does BroadcastPlugin. See <http://www.gammon.com.au/scripts/doc.php?function=BroadcastPlugin> for more details on that. In this case you would want your plugin's OnPluginBroadcast function to specifically look for messages from the GMCP handler.
 
 A typical OnPluginBroadcast for GMCP messages might look like this...

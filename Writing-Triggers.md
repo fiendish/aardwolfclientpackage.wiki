@@ -51,9 +51,13 @@ The short answer is that you can't, but you can do something else.
 
 First a 1 minute lesson on GMCP in MUSHclient:
 
-GMCP is just a special case of what are called "[subnegotiations](https://tools.ietf.org/html/rfc854)" in the Telnet data stream. Any time the server sends you [0xFF 0xFA 0xC9] and then some data and then [0xFF 0xF0], MUSHclient enables receipt and handling for these special messages, but it does not specifically understand the GMCP protocol without help from the [[GMCP Handler|GMCP-Handler]] plugin which is an interpreter plugin provided here.
+GMCP is just a special case of what are called "[subnegotiations](https://tools.ietf.org/html/rfc854)" in the Telnet data stream. Any time the server sends you `[0xFF 0xFA]` (IAC SB) and then an option code number and then some data and then `[0xFF 0xF0]` (IAC SE), that is called a subnegotiation and the data is treated differently. GMCP is just what we call it when the server uses 201 for the option code and then formats the embedded data in a predictable way. MUSHclient enables receipt and handling for subnegotiations, but it still does not natively understand the GMCP option code or formatting without help from the [[GMCP Handler|GMCP-Handler]] plugin which is an interpreter plugin provided here. 
 
-All "subnegotiation" messages in MUSHclient get consumed by the [[GMCP Handler|GMCP-Handler]] plugin, which analyzes them for GMCP content and then announces to other plugins that it got a new GMCP message and which message it got. It doesn't announce the message contents, just which message arrived.
+(I suppose if, after reading the rest of this, you strongly dislike this approach, you can petition for native GMCP protocol trigger support on the MUSHclient forums at <http://mushclient.com/forum/>)
+
+(For a more detailed technical discussion of GMCP, see <http://mushclient.com/gmcp>)
+
+All "subnegotiation" messages in MUSHclient get consumed by the GMCP Handler plugin, which analyzes them for GMCP content and then announces to other plugins that it got a new GMCP message and which message it got. It doesn't announce the message contents, just which message arrived. You can then later inspect the latest received values for that message type.
 
 When a char.status comes through, for example, it says "Hey everyone I got a new char.status". It does this using the BroadcastPlugin function.
 

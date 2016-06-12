@@ -44,3 +44,66 @@ See this forum post explaining how to translate the zMUD/CMUD multi-state trigge
 
 See the guide page on that subject here:
 [[Command Line Aliases And Triggers]]
+
+## How do I trigger on new GMCP data?
+
+The short answer is that you can't, but you can do something else.
+
+First a 1 minute lesson on GMCP in MUSHclient:
+
+GMCP is just a special case of what are called "[subnegotiations](https://tools.ietf.org/html/rfc854)" in the Telnet data stream. Any time the server sends you [0xFF 0xFA 0xC9] and then some data and then [0xFF 0xF0], MUSHclient enables receipt and handling for these special messages, but it does not specifically understand the GMCP protocol without help from the [[GMCP Handler|GMCP-Handler]] plugin which is an interpreter plugin provided here.
+
+All "subnegotiation" messages in MUSHclient get consumed by the [[GMCP Handler|GMCP-Handler]] plugin, which analyzes them for GMCP content and then announces to other plugins that it got a new GMCP message and which message it got. It doesn't announce the message contents, just which message arrived.
+
+When a char.status comes through, for example, it says "Hey everyone I got a new char.status". It does this using the BroadcastPlugin function.
+
+In any plugin that wants to know when GMCP data has arrived, you can add a function called OnPluginBroadcast that will get called automatically any time another plugin does BroadcastPlugin. See <http://www.gammon.com.au/scripts/doc.php?function=BroadcastPlugin> for more details on that. In this case you would want your plugin's OnPluginBroadcast function to specifically look for messages from the GMCP handler.
+
+A typical OnPluginBroadcast for GMCP messages might look like this...
+```lua
+function OnPluginBroadcast(msg, id, name, text)
+  if id == "3e7dedbe37e44942dd46d264" then -- message from the gmcp handler
+    if (text == "char.status") then
+       -- these next 3 lines fetch the char.status table and put it into a variable called charstatus
+       res, gmcparg = CallPlugin("3e7dedbe37e44942dd46d264","gmcpval","char.status")
+       luastmt = "charstatus = " .. gmcparg
+       assert (loadstring (luastmt or "")) ()
+
+       mylevel = tonumber(charstatus.level)
+       myState = tonumber(charstatus.state)
+    end
+  end
+end
+```
+If you want, you can [grab the latest version of gmcphelper from this repository](https://raw.githubusercontent.com/fiendish/aardwolfclientpackage/development/MUSHclient/lua/gmcphelper.lua) which has a nice little function that helps simplify and clean that up. It goes in the MUSHclient\lua directory.
+
+With this addition, you can get the same result with:
+```lua
+require "gmcphelper"
+function OnPluginBroadcast(msg, id, name, text)
+  if id == "3e7dedbe37e44942dd46d264" then -- message from the gmcp handler
+    if (text == "char.status") then
+       mylevel = tonumber(gmcp("char.status.level"))
+       myState = tonumber(gmcp("char.status.state"))
+    end
+  end
+end
+```
+Or you could choose to still grab the whole char.status table all at once with:
+```lua
+require "gmcphelper"
+function OnPluginBroadcast(msg, id, name, text)
+  if id == "3e7dedbe37e44942dd46d264" then -- message from the gmcp handler
+    if (text == "char.status") then
+       charstatus = gmcp("char.status")
+       mylevel = tonumber(charstatus.level)
+       myState = tonumber(charstatus.state)
+    end
+  end
+end
+```
+Notes:
+
+If you use the linked file for the gmcp() function, it will return nil if you haven't received that data from the MUD yet.
+ 
+You do not need to be working in a plugin to use the gmcp() function added by `require "gmcphelper"`, but only a plugin can have an OnPluginBroadcast function that is automatically notified when new GMCP data arrives.

@@ -21,7 +21,7 @@ In Ubuntu you could type:
 
 In Fedora you could type:
 
-    sudo yum install wine
+    sudo dnf install wine
 
 In Gentoo you could type:
 

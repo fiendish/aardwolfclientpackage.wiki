@@ -51,9 +51,9 @@ The short answer is that you can't, but you can do something else.
 
 First a 2 minute lesson on GMCP in MUSHclient (If you don't care to understand how GMCP works, skip down to the section [GMCP How-To](#gmcp-how-to)):
 
-GMCP is just a special case of what are called "[subnegotiations](https://tools.ietf.org/html/rfc854)" in the Telnet data stream. Any time the server sends you `[0xFF 0xFA]` (IAC SB) and then an option code number and then some data and then `[0xFF 0xF0]` (IAC SE), that is called a subnegotiation and the data is treated differently. GMCP is just what we call it when the server uses 201 for the option code and then formats the embedded data in a predictable way. MUSHclient enables receipt and handling for subnegotiations, but it still does not natively understand the GMCP option code or formatting without help from the [[GMCP Handler|GMCP-Handler]] plugin which is an interpreter plugin provided here. 
+GMCP is just a special case of what are called "[subnegotiations](https://tools.ietf.org/html/rfc854)" in the Telnet data stream. Any time the server sends you `[0xFF 0xFA]` (IAC SB) and then some special number and then some data and then `[0xFF 0xF0]` (IAC SE), that is called a subnegotiation and the data is treated differently. One major difference is that the data is not shown in your main output text by default. GMCP is just what we call it when the server uses 201 for the special number and then formats the embedded data using the JSON data transmission format. MUSHclient enables receipt and handling for subnegotiations, but it still does not natively understand the GMCP number or JSON formatting without help from the [[GMCP Handler|GMCP-Handler]] plugin which is an interpreter plugin provided here. 
 
-(I suppose if, after reading the rest of this, you strongly dislike this approach, you can petition for native GMCP protocol trigger support on the MUSHclient forums at <http://mushclient.com/forum/>)
+(If, after reading the rest of this, you strongly dislike this approach, you can petition for native GMCP protocol trigger support on the MUSHclient forums at <http://mushclient.com/forum/>)
 
 (For a more detailed technical discussion of GMCP, see <http://mushclient.com/gmcp>)
 

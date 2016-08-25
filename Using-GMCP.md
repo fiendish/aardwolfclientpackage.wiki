@@ -49,7 +49,7 @@ myLevel = tonumber(gmcp("char.status.level"))
 ```
 
 ### Getting notified when new GMCP data arrives
-The GMCP handler plugin notifies other plugins of new data using the [BroadcastPlugin](http://mushclient.com/scripts/doc.php?function=BroadcastPlugin) function which runs the (optional) [OnPluginBroadcast](http://mushclient.com/scripts/doc.php?general=plugin_callbacks) functions in all other plugins. In any plugin that wants to know when GMCP data has arrived, you can thus add `function OnPluginBroadcast(msg, id, name, text) ... end` that will get called automatically any time another plugin uses BroadcastPlugin. To do something on new GMCP data, you can look specifically for messages from the GMCP handler as described below.
+The GMCP handler plugin notifies other plugins of new data using the [BroadcastPlugin](http://mushclient.com/scripts/doc.php?function=BroadcastPlugin) function which runs the (optional) [OnPluginBroadcast](http://mushclient.com/scripts/doc.php?general=plugin_callbacks) functions in all other plugins. In any plugin that wants to know when GMCP data has arrived, you can thus add `function OnPluginBroadcast(msg, id, name, text) ... end` and look specifically for messages from the GMCP handler as described below.
 
 A typical OnPluginBroadcast for GMCP messages using the gmcp() function given above might look like this...
 ```lua

@@ -14,6 +14,7 @@ Guide/FAQs
 * [[Writing Macros]]
 * [[Writing Triggers]]
 * [[Using Variables]]
+* [[Using GMCP]]
 * [[Command Line Aliases and Triggers]]
 * [[Converting Scripts]]
 

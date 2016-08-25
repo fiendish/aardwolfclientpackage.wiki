@@ -21,7 +21,7 @@ There are two ways to interact with GMCP.
 2. [Get notified when new GMCP data has arrived.](#getting-notified-when-new-gmcp-data-arrives) This can only be done inside plugins because of the aforementioned technical limitation in MUSHclient's ability to natively handle GMCP.
 
 ### Asking for existing GMCP data
-All GMCP data is managed for you by the GMCP Handler plugin. To look at any of the values, you ask the handler for them using [CallPlugin](http://mushclient.com/scripts/doc.php?function=CallPlugin with the handler plugin ID. Tables of values are returned as text representations of the actual data that must be converted back into Lua tables on your end. Note: You do not need to be working in a plugin to access GMCP data. You can do this in any of your triggers or aliases.
+All GMCP data is managed for you by the GMCP Handler plugin. To look at any of the values, you ask the handler for them using [CallPlugin](http://mushclient.com/scripts/doc.php?function=CallPlugin) with the handler plugin ID. Tables of values are returned as text representations of the actual data that must be converted back into Lua tables on your end. Note: You do not need to be working in a plugin to access GMCP data. You can do this in any of your triggers or aliases.
 ```lua
 -- these next 3 lines fetch the char.status table as text and convert it to a Lua table called charstatus
 res, gmcptext = CallPlugin("3e7dedbe37e44942dd46d264","gmcpval","char.status") -- The GMCP Handler's plugin ID is 3e7dedbe37e44942dd46d264

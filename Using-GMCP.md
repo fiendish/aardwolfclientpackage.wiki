@@ -49,6 +49,10 @@ function OnPluginBroadcast(msg, id, name, text)
        charstatus = gmcp("char.status")
        myLevel = tonumber(charstatus.level)
        myState = tonumber(charstatus.state)
+       print("myLevel", myLevel, "myState", myState)
+    elseif (text == "comm.channel") then -- the GMCP Handler plugin says "I got a new chat!"
+       chat = gmcp("comm.channel")
+       print("got message from player", chat.player, ":", chat.msg)
     end
   end
 end
@@ -75,12 +79,14 @@ Putting that into a basic plugin might look like this:
 require "gmcphelper" -- adds the gmcp() function for simplifying data access
 function OnPluginBroadcast(msg, id, name, text)
   if id == "3e7dedbe37e44942dd46d264" then -- message from the GMCP Handler
-    print("Received announcement of new GMCP: "..text)
-    if (text == "char.status") then
+    if (text == "char.status") then -- the GMCP Handler plugin says "I got a new char.status!"
        charstatus = gmcp("char.status")
        myLevel = tonumber(charstatus.level)
        myState = tonumber(charstatus.state)
        print("myLevel", myLevel, "myState", myState)
+    elseif (text == "comm.channel") then -- the GMCP Handler plugin says "I got a new chat!"
+       chat = gmcp("comm.channel")
+       print("got message from player", chat.player, ":", chat.msg)
     end
   end
 end

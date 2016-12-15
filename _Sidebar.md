@@ -17,7 +17,7 @@ Guide/FAQs
 * [[Using GMCP]]
 * [[Command Line Aliases and Triggers]]
 * [[Converting Scripts]]
-* [[Channels only over GMCP?]]
+* [[Channels only over GMCP]]
 
 Featured Plugins
 * [[ASCII automap]]

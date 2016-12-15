@@ -1,6 +1,6 @@
 As of version r1900, the package asks the Aardwolf server to only send channel messages over [GMCP](http://www.aardwolf.com/wiki/index.php/Clients/GMCP)
 
-## How will this change affect me?
+## How does this affect me?
 
 Making triggers that use channel tags (see 'help tags' in game) won't work anymore, because the server won't be sending tagged channels anymore.
 

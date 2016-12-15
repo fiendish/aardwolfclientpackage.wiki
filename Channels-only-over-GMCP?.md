@@ -1,6 +1,6 @@
 # GMCP-only Channels
 
-As of r1900, the package asks the Aardwolf server to only send channel messages over [GMCP](http://www.aardwolf.com/wiki/index.php/Clients/GMCP)
+As of version r1900, the package asks the Aardwolf server to only send channel messages over [GMCP](http://www.aardwolf.com/wiki/index.php/Clients/GMCP)
 
 ## How will this change affect me?
 

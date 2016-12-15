@@ -7,4 +7,4 @@ http://www.aardwolf.com/wiki/index.php/Clients/GMCP
 
 ## How do I use GMCP in my plugins?
 
-See [[Using-GMCP]]
+See [[Using GMCP]]

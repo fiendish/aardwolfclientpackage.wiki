@@ -21,7 +21,7 @@ There are two ways to interact with GMCP.
 2. [Get notified when new GMCP data has arrived.](#getting-notified-when-new-gmcp-data-arrives) This can only be done inside plugins because of the aforementioned technical limitation in MUSHclient's ability to natively handle GMCP.
 
 ### Asking for existing GMCP data
-All GMCP data is managed for you by the GMCP Handler plugin. To look at any of the values, you can ask the handler for them using the gmcp() function included in the gmcphelper Lua script file. 
+All GMCP data is managed for you by the GMCP Handler plugin. To look at any of the values, you can ask the handler for them using the gmcp() helper function included in the lua/gmcphelper.lua Lua script file. 
 
 Note: You do not need to be working in a plugin to access GMCP data. You can do this in any of your triggers or aliases.
 ```lua

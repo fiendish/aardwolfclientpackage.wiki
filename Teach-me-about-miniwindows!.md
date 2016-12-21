@@ -4,7 +4,9 @@ Ok. Let's cover this in two sections...
 
 ## Miniwindows in the Aardwolf MUSHclient Package
 
-Miniwindows in the package all share certain characteristics with each other that are introduced in tips #2 and #3 in the center of the [[welcome message box|NewConnection]] that pops up the first time you run the package.
+Miniwindows are graphical elements added to MUSHclient by scripts that mimic small floating windows that can be moved around the screen. In the Screen Reader version of the package, these are hidden so they don't get in the way. 
+
+Miniwindows in the package all share certain characteristics with each other that are introduced in tips #2 and #3 in the center of the [[welcome message box|New-user-welcome]] that pops up the first time you run the package.
 
 [[images/newconnectioncircled.png]]
 

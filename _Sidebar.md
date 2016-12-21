@@ -1,15 +1,15 @@
 Project Details
 * [Introduction](Home)
 * [[Why Should I Use This?]]
-* [[Teach me about miniwindows!]]
 * [[Installing and Upgrading]]
-* [[Mac and Linux]]
 * [[Version Numbering]]
 * [[Who makes this?]]
+* [[Mac and Linux]]
 * [[License And Other Misc Project Info]]
 
 Guide/FAQs
 * [[FAQ]]
+* [[Teach me about miniwindows!]]
 * [[Writing Aliases]]
 * [[Writing Macros]]
 * [[Writing Triggers]]

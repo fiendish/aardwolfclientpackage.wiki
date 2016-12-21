@@ -8,10 +8,9 @@ There are three major ways you can experience Aardwolf:
 Let's quickly walk through them...
 
 ## Basic Telnet
-If you've never used anything else, you probably won't realize how bad this is. But this is a horrible, crappy choice. Once you move on to a real client, you'll see that there is really no excuse for this kind of Neo-Luddite silliness. The game is text-based, but there is no reason to limit yourself to using stone age tools like basic telnet. No aliases. No triggers. No large buffers. No visuals. No nothing. When your fingers fall off because you had to type out "south" for the ten thousandth time you'll realize that it was all a horrible mistake. Blech. For your own sanity and the health of your wrists, please skip this option. You'll thank me later.
+If you've never used anything else, you probably won't realize how bad this is. But this is a horrible, crappy choice. Once you move on to a real client, you'll see that there is really no excuse for this kind of Neo-Luddite silliness. The game is text-based, but there is no reason to limit yourself to using stone age tools like basic telnet. No aliases. No triggers. No large buffers. No nothing. When your fingers fall off because you had to type out "south" for the ten thousandth time you'll realize that it was all a horrible mistake. Blech. For your own sanity and the health of your wrists, please skip this option. You'll thank me later.
 
-[[images/rawtelnet.png]]
-
+![Screenshot of basic telnet](images/rawtelnet.png)
 ## A special client that sucks far less than basic telnet
 There are a number of great MUD/MUSH/MUCK/MUX/MOO clients out there that are all in their own ways better than basic telnet. I prefer [MUSHclient](http://www.mushclient.com/mushclient/mushclient.htm) for a number of reasons. First, it's [free and open source software](https://en.wikipedia.org/wiki/Free_and_open-source_software). This means that it costs you no money to download and you can also see and modify and redistribute the source code of the program if you choose. Second, the author Nick Gammon is extremely responsive to posts on his forums. If you ever find a bug in MUSHclient, he usually has a fix for it the same day. Third, of all the clients I've used it's the most highly extensible. The ability to draw directly to the screen and capture user events like mouse clicks and drags from inside a third-party plugin opens up an incredible world of creative exploration for the savvy scripter.
 

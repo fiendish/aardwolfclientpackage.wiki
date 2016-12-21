@@ -12,4 +12,4 @@ For questions, comments, and suggestions about this guide or questions and comme
 
 Bug reports and feature requests, no matter how trivial, should be submitted by going to the [Issues](https://github.com/fiendish/aardwolfclientpackage/issues) page and filing a New Issue.
 
-[[images/screenshot1.png|alt=Screenshot]]
+[[images/screenshot1.png|alt=Screenshot of MUSHclient]]

@@ -48,7 +48,7 @@ Selecting "Bring To Front" from the right-click menu on the channel capture wind
 
 You can lock and unlock your miniwindow layout at any time. See here for more information:
 
-[[Layout#How_do_I_lock_my_layout?|Layout#How_do_I_lock_my_layout?]]
+[[Main-output-layout#how-do-i-lock-my-layout|Main-output-layout#how-do-i-lock-my-layout]]
 
 ## Miniwindows: A Technical Overview
 

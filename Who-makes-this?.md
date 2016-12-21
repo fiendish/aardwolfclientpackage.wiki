@@ -11,4 +11,4 @@ There are three ways you can do this. In order of increasing probability of succ
   1. finger Fiendish to find my email address and then write an email
   2. tech I have a question that only Fiendish can answer
   3. tell Fiendish Hey, I'm using aard mushclient snapshot r\<[[number_goes_here|Version-Numbering]]\> and I'd like to know...
-  4. board personal;note write Fiendish
+  4. board personal; note write Fiendish

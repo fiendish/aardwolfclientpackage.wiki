@@ -2,7 +2,7 @@ Project Details
 * [Introduction](Home)
 * [[Why Should I Use This?]]
 * [[Teach me about miniwindows!]]
-* [[Upgrading]]
+* [[Installing and Upgrading]]
 * [[Mac and Linux]]
 * [[Version Numbering]]
 * [[Who makes this?]]

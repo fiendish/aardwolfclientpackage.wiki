@@ -98,3 +98,13 @@ end
 </script>
 </muclient>
 ```
+# Debugging GMCP
+GMCP data is normally invisible, so the GMCP handler plugin provides a command for inspecting your incoming GMCP messages and the stored GMCP data.
+
+* `gmcpdebug 1` will print the contents of each new GMCP message that arrives.
+* `gmcpdebug 2` will print the entire contents of your stored GMCP data when a new message arrives.
+* `gmcpdebug 0` disables debug messages.
+
+# GMCP Data Sent By Aardwolf
+
+For a description of all data sent by GMCP in Aardwolf, see: <http://www.aardwolf.com/wiki/index.php/Clients/GMCP>

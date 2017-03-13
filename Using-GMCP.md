@@ -1,16 +1,16 @@
-First a 2 minute lesson on GMCP in MUSHclient (If you don't care to understand how GMCP works, skip down to the section [GMCP How-To](#gmcp-how-to)):
+First a 2 minute under the hood of GMCP in MUSHclient (If you don't care to understand how GMCP works, skip down to the section [GMCP How-To](#gmcp-how-to)):
 
-GMCP is just a special case of what are called "[subnegotiations](https://tools.ietf.org/html/rfc854)" in the Telnet data stream. Any time the server sends you the bytes `[0xFF 0xFA]`<sup name="iacsbiacse">[1](#f1)</sup> and then some special number and then some data and then the bytes `[0xFF 0xF0]`<sup name="iacsbiacse">[1](#f1)</sup>, that is called a subnegotiation and the data is treated differently. Probably the biggest difference is that the data is not shown in your main output text. GMCP is just what we call it when the server uses 201 for the special number and then formats the embedded data using the [JSON](http://json.org) data transmission format. 
+GMCP is just a special case of what are called "[subnegotiations](https://tools.ietf.org/html/rfc854)" in the Telnet data stream. Any time the server sends you the bytes `[0xFF 0xFA]`<sup>[1](#f1)</sup> and then some special number and then some data and then the bytes `[0xFF 0xF0]`<sup>[1](#f1)</sup>, that is called a subnegotiation and the data is treated differently instead of being printed to your screen. GMCP is just<sup>[2](#f2)</sup> what we call it when the server uses 201 for the special number and then formats the embedded data using the [JSON](http://json.org) data transmission format. 
 
 <sup name="f1">1</sup> We call these bytes `IAC SB` and `IAC SE`, or `Interpret As Command - Subnegotiation Begin` and `Interpret As Command - Subnegotiation End` [↩](#iacsbiacse)
 
-MUSHclient enables us to write plugins to handle arbitrary subnegotiations, but it does not natively understand the GMCP number or JSON formatting. To add that functionality we have the [[GMCP Handler|GMCP-Handler]] plugin, which is provided with the Aardwolf MUSHclient Package. One of the results of this is that you cannot add a "Trigger" for GMCP data. You can access existing information from anywhere using the methods shown below, but you can only get notified of new data via plugin broadcasts which are only available in plugins.
+<sup name="f2">2</sup> There are a few other rules, but they're not very important. (For a more detailed technical discussion of GMCP, see <https://www.mushclient.com/gmcp>)
+
+MUSHclient enables us to write plugins to handle arbitrary subnegotiations, but it does not natively understand the GMCP number or the JSON formatting. To add that functionality we have the [[GMCP Handler|GMCP-Handler]] plugin, which is provided with the Aardwolf MUSHclient Package. One of the results of not having true native support is that you cannot just add a "Trigger" for GMCP data through the MUSHclient GUI. You can access existing information using the methods shown below, but you can only get notified of new data via special messages which are only sent to plugins.
 
 (If, after reading the rest of this, you strongly dislike the described approach, you can always petition for native GMCP trigger support on the MUSHclient forums at <http://mushclient.com/forum/>)
 
-(For a more detailed technical discussion of GMCP, see <http://mushclient.com/gmcp>)
-
-All "subnegotiation" messages in MUSHclient get read by the GMCP Handler plugin, which analyzes them for GMCP content and then announces to other plugins that it got a new GMCP message and which message it got. It doesn't announce the message contents, just which message arrived. You can then later inspect the latest received values for that message type.
+All "subnegotiation" messages in MUSHclient get read by the GMCP Handler plugin, which analyzes them for GMCP content and then announces to other plugins that it got a new GMCP message and which message it got. It doesn't announce the message contents, just which message arrived. You can then later inspect the latest received values for the announced message type.
 
 When a char.status comes through, for example, it says "Hey everyone I got a new char.status". Then any script that is interested can request char.status values after that.
 
@@ -38,7 +38,7 @@ myLevel = tonumber(gmcp("char.status.level"))
 ```
 
 ### Getting notified when new GMCP data arrives
-The GMCP handler plugin notifies other plugins of new data using the [BroadcastPlugin](http://mushclient.com/scripts/doc.php?function=BroadcastPlugin) function which runs the (optional) [OnPluginBroadcast](http://mushclient.com/scripts/doc.php?general=plugin_callbacks) functions in all other plugins. In any plugin that wants to know when GMCP data has arrived, you can thus add `function OnPluginBroadcast(msg, id, name, text) ... end` and look specifically for messages from the GMCP handler as described below.
+The GMCP handler plugin notifies other plugins of new data using the [BroadcastPlugin](http://mushclient.com/scripts/doc.php?function=BroadcastPlugin) function which runs the (optional) [OnPluginBroadcast](http://mushclient.com/scripts/doc.php?general=plugin_callbacks) functions in all other plugins. In any plugin that wants to know when GMCP data has arrived, you can add `function OnPluginBroadcast(msg, id, name, text) ... end` and look specifically for messages from the GMCP handler as described below.
 
 A typical OnPluginBroadcast for GMCP messages using the gmcp() function given above might look like this...
 ```lua

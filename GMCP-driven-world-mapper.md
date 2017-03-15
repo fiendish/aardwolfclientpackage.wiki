@@ -8,14 +8,14 @@ Probably something like this
 [[images/gmcpmapper.png]]
 
 ### What do the different room colors mean?
-Some special rooms have colors that tell whether they are a bank, shop, guild, questor, etc. You can see (and redefine) these color settings in the configuration options as explained below in "Are there any configuration options?"
+Some special rooms have colors that tell whether they are a bank, shop, guild, questor, etc.
 
 The rest of the room colors are based on terrain. Right-clicking on a room gives you the option to change the color assigned to its terrain. Keep in mind that this will change the color of all rooms of that terrain type.
 
 ### Are there any configuration options?
-Oh, yeah. Tons of them! See that little box in the top left corner of the mapper that looks like `[*]`? Click on that to bring up a display configuration menu. (Click on the `[x]` to close it again.)
+Yes. See that little box in the top left corner of the mapper that looks like `[*]`? Click on that to bring up a display configuration menu. (Click on the `[x]` to close it again.)
 
-In this menu, all of the items are clickable. If the item is a color, then a color picker dialog will come up. If the item is a number, then a number input dialog will come up. And so on.
+In this menu, all of the items are clickable.
 
 [[images/gmcpmapperconfig.png]]
 

@@ -155,7 +155,7 @@ Note: You will not be allowed to set an index as the bouncerecall command if it 
 
 User "Hosch" also has a nice writeup about getting the most out of your mapper.
 
-http://www.holgerschurig.de/games/aardmapper.html
+https://web.archive.org/web/20150819093750/http://www.holgerschurig.de/games/aardmapper.html
 
 ## Database Corruption
 

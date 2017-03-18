@@ -32,12 +32,11 @@ and you'll see:
 AUTOMATIC MAPPER by Fiendish
 ** This is a very improved GMCP version of the original ATCP mapper by Nick Gammon.
 ** Some GMCP specific code added by Lasher.
-** A few new features contributed by Spartacus.
-** Many bugs squashed and major improvements made to the original design by Fiendish.
+** A few features contributed by Spartacus.
+** Many major improvements made to the original design by Fiendish.
 
 The window can be dragged to a new location by dragging the room name.
-Your current room is always in the center with a bolder border.
-LH-click on a room to speed-walk to it. RH-click on a room for options.
+LH-click on a room to speedwalk to it. RH-click on a room for options.
 
 LH-click on the "*" button on the upper-left corner for configuration settings.
 (click again on the [x] to close configuration)
@@ -54,6 +53,8 @@ LH-click on the "*" button on the upper-left corner for configuration settings.
  mapper help exploring     --> Commands to aid exploring
  mapper help moving        --> Commands for moving between rooms
  mapper help utils         --> Other utilitarian commands
+ mapper help search <txt>  --> Searches through help lines looking for a
+                               particular word or phrase.
 =============================================================================
 
 

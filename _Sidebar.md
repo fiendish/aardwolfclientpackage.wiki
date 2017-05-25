@@ -21,7 +21,7 @@ Guide/FAQs
 
 Featured Plugins
 * [[ASCII automap]]
-* [[Text Substitution (#sub and #gag)]]
+* [[Text Substitution (sub and gag)]]
 * [[GMCP driven world mapper]]
 * [[Communication log window]]
 * [[Copy with color codes]]

@@ -8,6 +8,10 @@ The plugin has built-in documentation covering several advanced features such as
 
 Type `#sub help` to display it.
 
+## Doesn't MUSHclient already have the ability to replace text with triggers?
+
+No. Not like this. At least not without going to a hell of a lot of trouble, which is what this plugin does for you.
+
 ## Can you give some examples of when and how you use it, for reference?
 
 ### Example 1

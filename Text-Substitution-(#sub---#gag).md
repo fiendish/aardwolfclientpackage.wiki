@@ -43,4 +43,4 @@ Then every time PlayerName shows up on the screen it will be followed by a littl
 
 ## I see that the plugin also does gags. Why? Can't MUSHclient already omit lines from output based on trigger pattern matches?
 
-MUSHclient can do that for things in the main output, but it can't also do it for your plugins without some kind of coordination. Using this plugin's #gag command will make it so that other plugins can cooperatively ask this plugin to filter their messages before displaying them. This is how the Communication Log miniwindow plugin is able to also reflect your #subs and #gags.
+MUSHclient can do that for things in the main output, but it can't also do it for your plugins without some kind of coordination. Using this plugin's #gag command will make it so that other plugins can cooperatively ask this plugin to filter their messages before displaying them. This is how the [[Communication log window]] plugin is able to also reflect your #subs and #gags.

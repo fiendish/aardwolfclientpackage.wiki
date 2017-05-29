@@ -14,7 +14,7 @@ Then use the provided functions as if they were part of your plugin.
 ### `StylesToColours (styles)`
 Converts a table of MUSHclient style runs into a string containing Aardwolf color codes.
 
-### `TruncateStyles(styles, start_index, end_index)`
+### `TruncateStyles (styles, start_index, end_index)`
 Returns a new styles table with any text before start_index and after end_index removed. Negative character indices will count back from the end, with -1 being the last character.b
 
 ### `ColoursToStyles (text)`
@@ -26,16 +26,16 @@ Takes a string containing Aardwolf color codes and removes all of the color code
 ### `strip_colours_from_styles (styles)`
 Returns a string representing just the bare text from a style table.
 
-### `canonicalize_colours(text)`
+### `canonicalize_colours (text)`
 Convert all color codes to 3 digit "@x" codes
 
 ### `stylesToANSI (styles)`
 Converts a series of style runs to a string with embedded ansi codes.
 
-### `AnsiToColours(ansi)`
+### `AnsiToColours (ansi)`
 Takes a string and converts embedded ansi color codes into Aardwolf "@" codes.
 
-### `ColoursToANSI(text)`
+### `ColoursToANSI (text)`
 Takes a string and converts embedded Aardwolf "@" codes into ansi color codes.
 
 ## Will this handle xterm 256 colors?

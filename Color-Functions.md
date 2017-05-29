@@ -18,7 +18,7 @@ Converts a table of MUSHclient style runs into a string containing Aardwolf colo
 Returns a new styles table with any text before start_index and after end_index removed. Negative character indices will count back from the end, with -1 being the last character.b
 
 ### `ColoursToStyles (text)`
-The reverse of StylesToColoursOneLine. This takes a string containing Aardwolf color codes and generates a sequence of MUSHclient style runs.
+The reverse of StylesToColours. This takes a string containing Aardwolf color codes and generates a sequence of MUSHclient style runs.
 
 ### `strip_colours (text)`
 Takes a string containing Aardwolf color codes and removes all of the color codes from it.

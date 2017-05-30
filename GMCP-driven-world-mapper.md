@@ -162,9 +162,9 @@ https://web.archive.org/web/20150819093750/http://www.holgerschurig.de/games/aar
 
 If either your computer or MUSHclient crashes, the database used for storing your mapper information may be left in an unusable and unrecoverable state. These situations are somewhat rare, but they can happen occasionally even on fairly stable computers. This is why the GMCP mapper plugin has a built-in facility for data integrity checks and daily rotating automatic backups as well as immediate manual backups.
 
-Every 24 hours (or when you launch MUSHclient if more than 24 hours have elapsed) the mapper plugin will, by default, attempt to make a backup copy of the database file that stores your map and portal information in it. If you happen to be in combat when the backup wants to run, the mapper will notify you and then wait until combat has ended.
+Every 24 hours (or when you launch MUSHclient if more than 24 hours have elapsed) the mapper plugin will, by default, attempt to make a backup copy of the database file that stores your map and portal information in it. If you happen to be in combat when the backup wants to run, the mapper will wait until combat has ended.
 
-If the backup runs successfully you will see a message like:
+If the backup runs successfully and you haven't explicitly silenced the backup messages, you will see a message like:
 
 [[images/backupmsg.png]]
 
@@ -176,14 +176,14 @@ or...well...pretty much anything else that looks bad and is obviously not a succ
 
 _If you ever see one of these error messages you may need to restore from a backup copy as described below._
 
-If you see **ERROR (`###`) trying to CreateDirectory: `_____`** then the mapper tried and failed to make the db_backups folder. You should fix the cause for this. It means you have MUSHclient in a place where, for some reason, it doesn't have access to make new folders.
+If you see **ERROR (`###`) trying to CreateDirectory: `_____`** then the mapper tried and failed to make the db_backups folder. You need to fix the cause for this. It means you have MUSHclient in a place where, for some reason, it doesn't have access to make new folders. And if it can't make the backup folder, then it can't make the backups.
 
 If you like living life on the edge, you can disable automatic backups by using the command
 
 `mapper backups off`
 
 
-But this is a BAD idea. Please don't disable backups and then come crying to me that you lost all your data. "But I was saving space!" you will say. And I will say "You saved 100 megabytes. Congratulations. Now you have nothing." Seriously, this is like riding a bicycle without a helmet. You can point at all kinds of studies about risk-taking and injury rates for bicyclists with and without helmets, but one day you might hit your head. And if you ride without a helmet you will die. And it will be entirely your fault. Be safe. Backup.
+But this is a **BAD** idea. Please don't disable backups and then come crying to me that you lost all your map data. "But I was saving space!" you will say. And I will say "You saved 100 megabytes. Congratulations. Now you have no maps." Seriously, this is like riding a bicycle without a helmet. You can point at all kinds of studies about risk-taking and injury rates for bicyclists with and without helmets, but one day you might hit your head. And if you ride without a helmet you will die. And it will be entirely your fault. Be safe. Backup. Also, please wear a helmet when riding a bicycle.
 
 If you need to save space and are willing to accept a slightly slower backup process, you can make it so that backups get .zip compressed with the command
 
@@ -193,7 +193,7 @@ If you need to save space and are willing to accept a slightly slower backup pro
 
 If you experienced a crash recently, you may find that your mapper database no longer works properly. That sucks but can be fixed as long as you have database backups.
 
-First, quit MUSHclient. You should never rename or move around files while MUSHclient is running.
+First, quit MUSHclient. You should never rename or move files while MUSHclient is running.
 
 Then get rid of the damaged database files. These should be named Aardwolf.db (or something_else.db if you've done something silly like making a new world file). The key to finding the right file is that the name of the database is the same as the world file that you use to connect to Aardwolf. The name of the default world file that everyone starts with in the Aardwolf MUSHclient Package is, conveniently, "Aardwolf". This makes the default mapper database file Aardwolf.db. So go find that file and delete it. You should also look for files named like Aardwolf.db-shm and Aardwolf.db-wal and delete those too if you find them.
 
@@ -201,7 +201,7 @@ Then look inside the **db\_backups** folder of your MUSHclient directory. You sh
 
 [[images/backup_files.png]]
 
-Make a copy of the most recent file (from BEFORE the crash) and put it in the same place where your old database file (the corrupt one you just deleted) was before in the MUSHclient directory. If you can't figure out when a backup file was made, you'll need to look at file modification dates. You can ask for help on the Tech channel in-game if you don't know how to search the internet.
+Make a copy of the most recent file with a creation time from before the crash and put it in the same place where your old database file (the corrupt one that you just deleted) was before in the MUSHclient directory. If you can't figure out when a backup file was made, do an internet search for "how to view file modification times" or ask on the Aardwolf in-game tech channel.
 
 You'll have to rename the backup file to match what your old database file was named before. So in the default case this means naming it "Aardwolf.db".
 

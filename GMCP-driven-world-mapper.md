@@ -203,7 +203,7 @@ Then look inside the **db\_backups** folder of your MUSHclient directory. You sh
 
 Make a copy of the most recent file with a creation time from before the crash and put it in the same place where your old database file (the corrupt one that you just deleted) was before in the MUSHclient directory. If you can't figure out when a backup file was made, do an internet search for "how to view file modification times" or ask on the Aardwolf in-game tech channel.
 
-If you had enabled zip compression of your backups and your backup database is a .zip archive, you will need to unzip it to extract the .db file.
+If you had enabled zip compression of your backups and your backup database is a .zip archive, you will need to unzip it to extract the mapper database file.
 
 You should then rename the backup database file to match what your old database file was named before so that the mapper plugin can find it. So in the default case this means naming it "Aardwolf.db".
 

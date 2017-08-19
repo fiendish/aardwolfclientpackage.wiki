@@ -3,7 +3,7 @@ If you don't want to read about how GMCP works, skip down to the section [GMCP H
 ***
 # What is GMCP?
 
-GMCP is a special case of something called "[subnegotiations](https://tools.ietf.org/html/rfc854)" in the Telnet data stream. Any time the server sends you the bytes `[0xFF 0xFA]`<sup>[1](#f1)</sup> and then some special number and then some data and then the bytes `[0xFF 0xF0]`<sup>[1](#f1)</sup>, that is called a subnegotiation and the data is treated as a special instruction for your client instead of being printed on the screen. GMCP is just<sup>[2](#f2)</sup> what we call it when the server uses 201 for the special number and then formats the embedded data using the [JSON](http://json.org) data transmission format. 
+GMCP is a special case of something called "[subnegotiations](https://tools.ietf.org/html/rfc854)" in the Telnet data stream. Any time the server sends you the bytes `[0xFF 0xFA]`<sup>[1](#f1)</sup> and then some special number and then some data and then the bytes `[0xFF 0xF0]`<sup>[1](#f1)</sup>, that is called a subnegotiation and the data is treated as an instruction for your client instead of being printed on the screen. GMCP is just<sup>[2](#f2)</sup> what we call it when the server uses 201 for the special number and then formats the embedded data using the [JSON](http://json.org) data transmission format. 
 
 <sup name="f1">1</sup> We call these bytes `IAC SB` and `IAC SE`, or `Interpret As Command - Subnegotiation Begin` and `Interpret As Command - Subnegotiation End` [↩](#iacsbiacse)
 

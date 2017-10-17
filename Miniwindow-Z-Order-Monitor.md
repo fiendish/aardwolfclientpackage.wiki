@@ -11,7 +11,7 @@ All of the included miniwindow plugins have right-click menu options 'Bring To F
 
 [[images/zordermenu.png]]
 
-## How do I make my own miniwindow plugins make use of your Z-ordering system?
+## How do I make my own miniwindow plugins use your Z-ordering system?
 If you want another miniwindow to fit into the Z-order system, there are only a few steps (the following assumes that the name of your miniwindow is stored in a variable called win)...
 
   * The name of your miniwindow must only contain numbers, letters, and the underscore character. Using the plugin UID as your miniwindow name is fine, for example.

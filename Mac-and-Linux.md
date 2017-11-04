@@ -16,12 +16,12 @@ One of the major benefits of using Wine is that you do not need to install Windo
 Requirements:
  * A computer with an x86 CPU (All Macs made since 2007 have x86 CPUs). Older PPC or ancient 68k Macs cannot use Wine.
 
-Visit: https://wine-staging.com/installation.html for instructions for installing Wine on various platforms.
+Visit https://wine-staging.com/installation.html for instructions for installing Wine on various platforms.
 
 ## Running MUSHclient in a virtual machine
 
 ### What is a virtual machine?
-Unlike Wine, where you do not need to actually install Windows to use Windows software, setting up a virtual machine means essentially creating a whole virtual computer running a second operating system that runs inside of your main operating system. Popular virtual machine software for the Mac includes [VirtualBox](http://www.virtualbox.org/), [VMware Fusion](http://www.vmware.com/products/fusion/overview.html), [Parallels Desktop](http://www.parallels.com/products/desktop/). Of those three, [VirtualBox](http://www.virtualbox.org/) has the significant benefit that it doesn't cost anything because it is [free/open source software](https://secure.wikimedia.org/wikipedia/en/wiki/Free_software).
+Unlike Wine, where you do not need to actually install Windows to use Windows software, setting up a virtual machine means essentially creating a whole virtual computer running a second operating system that runs inside of your main operating system. Popular virtual machine software for the Mac includes [VirtualBox](http://www.virtualbox.org/), [VMware Fusion](http://www.vmware.com/products/fusion/overview.html), [Parallels Desktop](http://www.parallels.com/products/desktop/). Of those three, [VirtualBox](http://www.virtualbox.org/) has the significant benefit that it is [free/open source software](https://secure.wikimedia.org/wikipedia/en/wiki/Free_software) and doesn't cost anything.
 
 ### How do I install a virtual machine on a Mac?
 Requirements:

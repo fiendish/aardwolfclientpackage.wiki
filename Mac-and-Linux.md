@@ -11,30 +11,12 @@ You can also see the [Wikipedia entry for Wine_(software)](https://secure.wikime
 
 One of the major benefits of using Wine is that you do not need to install Windows.
 
-### How do I install Wine in Linux?
+### How do I install Wine?
 
-Installing Wine in Linux is as simple and straightforward as installing anything else from the command line. Just open up a terminal and, for example...
-
-In Ubuntu you could type:
-
-    sudo apt-get install wine
-
-In Fedora you could type:
-
-    sudo dnf install wine
-
-In Gentoo you could type:
-
-    sudo emerge wine
-
-And so on...
-
-### How do I install Wine on a Mac?
 Requirements:
- * A Mac with an x86 CPU (All Macs made since 2007 use x86 CPUs). Older PPC or ancient 68k Macs cannot use Wine.
- * (maybe) X11 (this is already installed by default on Snow Leopard and Leopard. If you are running Tiger, you can install X11 from your Tiger installation DVD using the "Optional Installs.mpkg" file. This may also be automatically installed for you by other packages.)
+ * A computer with an x86 CPU (All Macs made since 2007 have x86 CPUs). Older PPC or ancient 68k Macs cannot use Wine.
 
-Either <http://winebottler.kronenberg.org/> or <http://www.playonmac.com/> or <http://wineskin.urgesoftware.com/> are really good options for getting Wine running on your Mac.
+Visit: https://wine-staging.com/installation.html for instructions for installing Wine on various platforms.
 
 ## Running MUSHclient in a virtual machine
 

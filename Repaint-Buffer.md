@@ -25,5 +25,5 @@ Most of the time you don't need to tell MUSHclient to refresh the screen. It wil
 
 If you're fine with using Redraw() given the described constraints, use that. If you're at all considering using Repaint(), though, do this instead:
 ```
-BroadcastPlugin (999, "repaint")
+BroadcastPlugin(999, "repaint")
 ```

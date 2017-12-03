@@ -4,7 +4,7 @@ As of version r1900, the package asks the Aardwolf server to only send channel m
 
 Making triggers that use channel tags (see 'help tags' in game) won't work anymore, because the server won't be sending tagged channels anymore.
 
-If you want to automate an action upon receipt of whole channel messages, you will need to do it in a plugin by following the instructions at [[Using-GMCP#getting-notified-when-new-gmcp-data-arrives]].
+If you want to automate an action upon receipt of whole channel messages, do it in a plugin by following the instructions at [[Using-GMCP#getting-notified-when-new-gmcp-data-arrives]].
 
 You can still trigger on other text that is printed to your screen.
 

@@ -10,4 +10,4 @@ You can still trigger on other text that is printed to your screen.
 
 ## Why?
 
-Sending channels twice, once via hidden GMCP and once with printed tags that then have to be removed, is wasteful on both ends. This way the server only needs to send half as many chat messages, and your client only needs to consume channels one way instead of doing it twice and making sure that they match. I really like GMCP. I think that it's conceptually better to treat channel messages as "out of band" and stop dealing with printed tags that have to be gagged, so here we are.
+I really like GMCP for things like channels. I think that it's both conceptually and practically better to treat channel messages as "out of band" and to stop dealing with printed tags that have to be anchored and gagged and can be broken by unterminated prompts or board notes. Also, sending channels twice, once via hidden GMCP and once with printed tags that then have to be removed, is also ever so slightly wasteful on both ends.

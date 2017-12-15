@@ -14,21 +14,11 @@ With this plugin, however, the main output area can be moved away from the top l
 
 [[images/mushclientyeswindow.png]]
 
-## How do I lock my layout?
+## How do I lock/save/restore my layout?
 
-To lock the current miniwindow layout, type
+To get layout command help, type
 ```
-aard layout lock
-```
-
-To unlock the current miniwindow layout, type
-```
-aard layout unlock
-```
-
-To check the current layout lock status, type
-```
-aard layout
+aard layout help
 ```
 
 ## Where is the scroll bar?

@@ -29,7 +29,6 @@ Featured Plugins
 * [[Health bars]]
 * [[Stats window]]
 * [[Bigmap display]]
-* [[Tick timer]]
 * [[Main output layout]]
 * [[New user welcome]]
 * [[Automatic update checker]]

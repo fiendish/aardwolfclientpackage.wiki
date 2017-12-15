@@ -25,4 +25,4 @@ And Ctrl+D would result in
 ```
 ## Will it also copy xterm 256 colors?
 
-Yes. xterm color support is provided for this plugin automatically by the special [[color code handler|AardwolfColors ]] included in the package.
+Yes. xterm color support is provided for this plugin automatically by the special [[color code handler|Color-Functions ]] included in the package.

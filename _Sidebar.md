@@ -19,7 +19,7 @@ Guide/FAQs
 * [[Converting Scripts]]
 * [[GMCP-only Channels]]
 
-Featured Plugins
+Featured Components
 * [[ASCII automap]]
 * [[Text Substitution (sub and gag)]]
 * [[GMCP driven world mapper]]
@@ -32,6 +32,7 @@ Featured Plugins
 * [[Main output layout]]
 * [[New user welcome]]
 * [[Automatic update checker]]
+* [[Miniwindow Color Themes]]
 
 Required Plugins (do not uninstall)
 * [[GMCP Handler]]

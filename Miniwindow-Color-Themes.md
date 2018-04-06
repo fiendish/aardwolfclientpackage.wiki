@@ -6,7 +6,11 @@ Type `aard theme change` and then select the theme you want to use.
 [[images/theme_chooser.png|alt=Screenshot of the color theme chooser dialog]]
 
 ## Making Your Own Themes ##
-Inside the `MUSHclient/lua/mw_themes` directory, you should find some Lua files. Inside each file is the definition for one color theme. You can make your own theme by copying the contents of one of the stock theme files such as Charcoal.lua (shown below) into a new file. The name of your file will be the name of the theme, but with any underscores converted into spaces. The theme switcher will automatically detect any Lua files inside that directory.
+Inside the `MUSHclient/lua/mw_themes` directory, you should find some Lua files. Inside each file is the definition for one color theme. You can make your own theme by copying the contents of one of the stock theme files such as Charcoal.lua (shown below) into a new file. 
+
+If you make a good theme, be sure to send it to Fiendish in game! If he likes it, he'll include it in the package to distribute to everyone.
+
+The name of your file will be the name of the theme, but with any underscores converted into spaces. The theme switcher will automatically detect any Lua files inside that directory. Make sure to use your own unique theme names to avoid having them accidentally overwritten in an update.
 
 Charcoal.lua:
 ```Lua

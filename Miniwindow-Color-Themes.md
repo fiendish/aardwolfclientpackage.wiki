@@ -54,4 +54,4 @@ return {
 
 ## Theme Examples ##
 
-<img src="images/theme_fourpanel.png" width="90%" alt="Screenshots of different color themes side-by-side">
+<img src="images/theme_fourpanel.png" width="100%" alt="Screenshots of different color themes side-by-side">

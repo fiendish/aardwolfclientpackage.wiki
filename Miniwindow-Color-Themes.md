@@ -3,7 +3,7 @@ There is a new subsystem being developed that allows plugin authors to unify the
 ## Switching Themes ##
 Type `aard theme change` and then select the theme you want to use.
 
-[[images/theme_chooser.png|alt="Screenshot of the color theme chooser dialog"]]
+[[images/theme_chooser.png|alt=Screenshot of the color theme chooser dialog]]
 
 ## Making Your Own Themes ##
 Inside the `MUSHclient/lua/mw_themes` directory, you should find some Lua files. Inside each file is the definition for one color theme. You can make your own theme by copying the contents of one of the stock theme files such as Charcoal.lua (shown below) into a new file. The name of your file will be the name of the theme, but with any underscores converted into spaces. The theme switcher will automatically detect any Lua files inside that directory.
@@ -55,5 +55,5 @@ return {
 ## Theme Examples ##
 
 <a href="images/theme_fourpanel.png">
-[[images/theme_fourpanel.png|alt="Screenshots of different color themes side-by-side"]]
+[[images/theme_fourpanel.png|alt=Screenshots of different color themes side-by-side]]
 </a>

@@ -61,3 +61,12 @@ return {
 <a href="images/theme_fourpanel.png">
 [[images/theme_fourpanel.png|alt=Screenshots of different color themes side-by-side]]
 </a>
+
+## How To Themeify Your Miniwindows ##
+
+Making your existing un-themed miniwindows work with the theme system requires following just a few steps and guidelines.
+
+* At the very top of the script section of your plugin, add `require "mw_theme_base"`. This will create a namespace called `Theme`, which will contain all of the special theme colors and functions (e.g. `Theme.BODY_TEXT` etc).
+* For window borders, title bars, resize widgets, and 3D boxes, always use the included special functions (described below).
+* As much as possible, stick to using the named colors shown above for your other interface elements like lines, buttons, and standard text. If you aren't sure which color to use for a certain element, try to coordinate with the nearest match in the stock package miniwindows like the communication log. If you don't think that any of the named colors are right for what you want to do, contact Fiendish about adding new named colors.
+* (in progress)

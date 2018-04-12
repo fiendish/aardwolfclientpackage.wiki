@@ -68,5 +68,29 @@ Making your existing un-themed miniwindows work with the theme system requires f
 
 * At the very top of the script section of your plugin, add `require "mw_theme_base"`. This will create a namespace called `Theme`, which will contain all of the special theme colors and functions (e.g. `Theme.BODY_TEXT` etc).
 * For window borders, title bars, resize widgets, and 3D boxes, always use the included special functions (described below).
+* Always draw the border before the title bar, otherwise it won't look right.
 * As much as possible, stick to using the named colors shown above for your other interface elements like lines, buttons, and standard text. If you aren't sure which color to use for a certain element, try to coordinate with the nearest match in the stock package miniwindows like the communication log. If you don't think that any of the named colors are right for what you want to do, contact Fiendish about adding new named colors.
-* (in progress)
+### Theme drawing functions ###
+* `Theme.Draw3DRect (win, left, top, right, bottom, depressed)`<BR>
+  A replacement for WindowRectOp action 5 (3d rectangle). It is used as the basis for all title bars and also the up/down arrow buttons in the communication log.
+* `Theme.Draw3DTextBox(win, font, left, top, text, utf8)`<BR>
+  Draws a 3D rectangle with text inside of it. Returns the width.
+* `Theme.DrawTextBox(win, font, left, top, text, utf8, outlined, bgcolor, textcolor)`<BR>
+  Draws a flat rectangle with text inside. The default values for bgcolor and textcolor are Theme.CLICKABLE and Theme.CLICKABLE_TEXT. Returns the width.
+* `Theme.DrawResizeTag(win, type, x1, y1)`<BR>
+  Draws the visual element for the resize widget. Type can be "full" (like the communication log) or "demi" (the default). Leave x1 and y1 nil to draw the resizer in the bottom right corner.
+* `Theme.AddResizeTag(win, type, x1, y1, mousedown_callback, dragmove_callback, dragrelease_callback)`<BR>
+  Calls Theme.DrawResizeTag and then assigns a hotspot and drag handler to it using the provided callback method names. As with WindowAddHotspot and WindowDragHandler, the method names must be strings.
+* `Theme.DrawTitleBar(win, font, title, text_alignment)`<BR>
+  Draws the 3D title bar. Text alignment can be "left", "right", or "center" (the default).
+  _details about multi-line titles should go here_
+* `Theme.DrawBorder(win)`<BR>
+  Draws the window border.
+* `Theme.OutlinedText(win, font, text, startx, starty, endx, endy, color, outline_color, utf8)`<BR>
+  Draws colored text with an outline. If outline_color is nil, Theme.THREE_D_HARDSHADOW is used.
+* `Theme.WindowTextFromStyles(win, font, styles, left, top, right, bottom, utf8)`<BR>
+  A convenience function for drawing styleruns of text. If any run has nil v.textcolour, Theme.BODY_TEXT is used.
+* `Theme.OutlinedTextFromStyles(win, font, styles, startx, starty, endx, endy, outline_color, utf8)`<BR>
+  Theme.WindowTextFromStyles + Theme.OutlinedText
+* `Theme.Popup(win, font_id, info, left, top, stay_left_of, stay_right_of)`<BR>
+  Like mw.lua's popup function, but with theme colors. left and top are your preferred display location. stay_left_of and stay_right_of are guidance coordinates for keeping the popup visible when the miniwindow is near the edge of the screen.

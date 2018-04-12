@@ -82,15 +82,15 @@ Making your existing un-themed miniwindows work with the theme system requires f
 * `Theme.AddResizeTag(win, type, x1, y1, mousedown_callback, dragmove_callback, dragrelease_callback)`<BR>
   Calls Theme.DrawResizeTag and then assigns a hotspot and drag handler to it using the provided callback method names. As with WindowAddHotspot and WindowDragHandler, the method names must be strings.
 * `Theme.DrawTitleBar(win, font, title, text_alignment)`<BR>
-  Draws the 3D title bar. Text alignment can be "left", "right", or "center" (the default).
+  Draws the 3D title bar. Text alignment can be "left", "right", or "center" (the default). Returns the height of the title bar.
   _details about multi-line titles should go here_
 * `Theme.DrawBorder(win)`<BR>
   Draws the window border.
 * `Theme.OutlinedText(win, font, text, startx, starty, endx, endy, color, outline_color, utf8)`<BR>
   Draws colored text with an outline. If outline_color is nil, Theme.THREE_D_HARDSHADOW is used.
 * `Theme.WindowTextFromStyles(win, font, styles, left, top, right, bottom, utf8)`<BR>
-  A convenience function for drawing styleruns of text. If any run has nil v.textcolour, Theme.BODY_TEXT is used.
+  A convenience function for drawing styleruns of text. If any run has nil v.textcolour, Theme.BODY_TEXT is used. Returns the right edge.
 * `Theme.OutlinedTextFromStyles(win, font, styles, startx, starty, endx, endy, outline_color, utf8)`<BR>
-  Theme.WindowTextFromStyles + Theme.OutlinedText
+  Theme.WindowTextFromStyles + Theme.OutlinedText. Returns the right edge.
 * `Theme.Popup(win, font_id, info, left, top, stay_left_of, stay_right_of)`<BR>
   Like mw.lua's popup function, but with theme colors. left and top are your preferred display location. stay_left_of and stay_right_of are guidance coordinates for keeping the popup visible when the miniwindow is near the edge of the screen.

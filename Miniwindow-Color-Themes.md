@@ -72,7 +72,7 @@ Making your existing un-themed miniwindows work with the theme system requires f
 * As much as possible, stick to using the named colors shown above for your other interface elements like lines, buttons, and standard text. If you aren't sure which color to use for a certain element, try to coordinate with the nearest match in the stock package miniwindows like the communication log. If you don't think that any of the named colors are right for what you want to do, contact Fiendish about adding new named colors.
 ### Theme drawing functions ###
 * `Theme.Draw3DRect (win, left, top, right, bottom, depressed)`<BR>
-  A replacement for WindowRectOp action 5 (3d rectangle). It is used as the basis for all title bars and also the up/down arrow buttons in the communication log.
+  A replacement for WindowRectOp action 5 (3D rectangle). It is used as the basis for all title bars and also the up/down arrow buttons in the communication log.
 * `Theme.Draw3DTextBox(win, font, left, top, text, utf8)`<BR>
   Draws a 3D rectangle with text inside of it. Returns the width.
 * `Theme.DrawTextBox(win, font, left, top, text, utf8, outlined, bgcolor, textcolor)`<BR>

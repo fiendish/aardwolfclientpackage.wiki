@@ -87,14 +87,18 @@ The channel capture miniwindow, through the magic of awesomeness, supports selec
 
 ### Send your own custom lines to the log window
 
-There is a function in the plugin, called `storeFromOutside` that makes it easy to log arbitrary lines of colored text in the communication log window. You use it via the `CallPlugin()` access function, with input of a string with embedded Aardwolf color codes (example below).
+There is a function in the plugin, called `storeFromOutside` that makes it easy to log arbitrary lines of colored text in the communication log window. You use it via the `CallPlugin()` access function, with input of a string with embedded Aardwolf color codes (examples below). `storeFromOutside` takes two arguments, the first is the message you want to store, and the second is which tab you want to store in.
 
 For documentation on `CallPlugin()`, see 
 http://mushclient.com/scripts/doc.php?function=CallPlugin
 
-Example:
-`CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO")`
+Examples:
 
+`CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO")`
+`CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO", 3)`
+`CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO", "My Echos")`
+
+As indicated above, the tab argument is optional. It controls which tab your message goes to either by sequential order (number) or by name (quoted text).
 
 [[images/store_from_outside.png]]
 

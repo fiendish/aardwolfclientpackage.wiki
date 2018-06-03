@@ -93,11 +93,11 @@ For documentation on `CallPlugin()`, see
 http://mushclient.com/scripts/doc.php?function=CallPlugin
 
 Examples:
-
-`CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO")`
-`CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO", 3)`
-`CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO", "My Echos")`
-
+```
+CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO")
+CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO", 3)
+CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO", "My Echos")
+```
 As indicated above, the tab argument is optional. It controls which tab your message goes to either by sequential order (number) or by name (quoted text).
 
 [[images/store_from_outside.png]]

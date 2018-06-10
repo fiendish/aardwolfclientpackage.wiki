@@ -102,7 +102,7 @@ As indicated above, the tab argument is optional. It controls which tab your mes
 
 [[images/store_from_outside.png]]
 
-To get Aardwolf color codes from a table of MUSHclient styles, see the function [[StylesToColoursOneLine(styles_table)|AardwolfColors#StylesToColoursOneLine-(styles,-start-column,-end-column)]]  in aardwolf_colors.lua.
+To get Aardwolf color codes from a table of MUSHclient styles, see the function [[StylesToColours(styles_table)|Color-Functions#stylestocolours-styles]]  in aardwolf_colors.lua.
 
 ## Creating multiple log windows
 

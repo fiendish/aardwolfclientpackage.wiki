@@ -1,0 +1,31 @@
+version: 1.0.{build}
+branches:
+  only:
+  - master
+skip_tags: true
+skip_branch_with_pr: true
+image: Ubuntu
+environment:
+  auth_token:
+    secure: BHq66sxwoj9ajBynGdySOpLI+adrVx7LFrXhUEk6UyCIHMHRiLh0VU/QsIV9AN8u
+build: off
+test: off
+deploy_script:
+- ps: >-
+    git config --global credential.helper store
+
+    Add-Content "$HOME\.git-credentials" "https://$($env:auth_token):x-oauth-basic@github.com`n"
+
+    git config --global user.name "Avi Kelman (fiendish)"
+
+    git config --global user.email "patcherton.fixesthings@gmail.com"
+
+    git remote add upstream https://github.com/fiendish/aardwolfclientpackage.wiki.git 2>&1 | write-host
+
+    git fetch origin master 2>&1 | write-host
+
+    git fetch upstream master 2>&1 | write-host
+
+    git merge upstream/master --no-edit
+
+    git push upstream master

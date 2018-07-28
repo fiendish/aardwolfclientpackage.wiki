@@ -60,6 +60,10 @@ Then uncheck the box for "Enable Keypad Keys".
 Go to Game->Configure->Output... as shown above.
 Click on the "Font..." button and choose a new font.
 
+## How do I change miniwindow fonts?
+
+Most of the included miniwindow plugins can be configured by right-clicking on them, except for the GMCP mapper which has a button in its top left corner.
+
 ## How do I get rid of the bubble that shows line numbers and dates?
 
 Go to Game->Configure->Output... as shown above.

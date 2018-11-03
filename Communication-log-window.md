@@ -104,9 +104,17 @@ As indicated above, the tab argument is optional. It controls which tab your mes
 
 To get Aardwolf color codes from a table of MUSHclient styles, see the function [[StylesToColours(styles_table)|Color-Functions#stylestocolours-styles]]  in aardwolf_colors.lua.
 
-## Creating multiple log windows
+## Creating multiple logs
 
-If you want to have multiple log windows, each capturing different channels, you should take the following steps:
+### Tabs
+
+The log window supports multiple tabs, each with its own name and own set of captures. To create a new tab, right-click on the log window and choose "Add New Tab". That will create a new numbered tab. You can then set the tab's name and customize its captures in the right-click menu.
+
+[[images/comm_log_tabs.png]]
+
+### Whole Windows
+
+If you want to have multiple whole windows, you should take the following steps:
 
   1. Go into your plugins folder and find `aard_channels_fiendish.xml`
   2. Make a duplicate of that file (copy/paste) in the same folder. Give the duplicate any name you want, as long as the new file keeps the same .xml file type.<BR><BR>[[images/duplicate_comm_log_plugin.png]]

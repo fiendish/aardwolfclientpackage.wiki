@@ -126,7 +126,7 @@ See here for details on that feature of the layout plugin:
 ## How do I remove or change the Aardwolf logo background image in the main output?
 The image file being used is `MUSHclient/worlds/plugins/images/aardbg13.png`
 
-To have the image not show, either rename or remove that file. To change the image, just replace it with a new one.
+To change the image, just replace it with a new one. To have the image not show, make yourself a new color theme with LOGO_OPACITY set to 0 (read [[Miniwindow-Color-Themes]]).
 
 ## How do I send a literal semicolon?
 Semicolon is the default line-break character for MUSHclient. In order to send a literal ; without having it eaten, you need to type two of them. 

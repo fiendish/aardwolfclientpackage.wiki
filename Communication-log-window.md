@@ -87,18 +87,27 @@ The channel capture miniwindow, through the magic of awesomeness, supports selec
 
 ### Send your own custom lines to the log window
 
-There is a function in the plugin, called `storeFromOutside` that makes it easy to log arbitrary lines of colored text in the communication log window. You use it via the `CallPlugin()` access function, with input of a string with embedded Aardwolf color codes (examples below). `storeFromOutside` takes two arguments, the first is the message you want to store, and the second is which tab you want to store in.
+There is a function in the plugin called `storeFromOutside` that makes it easy to log arbitrary lines of colored text in the communication log window. You use it via the `CallPlugin()` access function (examples below). 
+
+`storeFromOutside` takes four arguments:
+
+1. the message you want to store in Aardwolf color code format
+2. (optional) the tab name or number to store it in
+3. (optional) true/false for controlling whether to timestamp the line (defaults to true if nil)
+4. (optional) true/false for whether to omit the line from the log file (defaults to false if nil)
 
 For documentation on `CallPlugin()`, see 
 http://mushclient.com/scripts/doc.php?function=CallPlugin
 
 Examples:
-```
+```Lua
+-- use tab 1, add a timestamp, and log the message to file
 CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO")
-CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO", 3)
-CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO", "My Echos")
+-- use tab "My Echos", don't add a timestamp, and log the message to file
+CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO", "My Echos", false)
+-- use tab 3, add a timestamp, and do not log the message to file
+CallPlugin("b555825a4a5700c35fa80780","storeFromOutside","HELLO@RHello@Mhello@x215hello@x66HELLO", 3, true, true)
 ```
-As indicated above, the tab argument is optional. It controls which tab your message goes to either by sequential order (number) or by name (quoted text).
 
 [[images/store_from_outside.png]]
 

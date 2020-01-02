@@ -31,7 +31,7 @@ Copy all of the quoted lines of code from the forum entry. It probably begins wi
 
 and ends with 
 
-   </muclient>
+    </muclient>
 
 Open a text editor (such as Notepad) and paste the plugin into it.
 

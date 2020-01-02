@@ -118,10 +118,10 @@ For more details on these and other secret configuration options, see this page:
 
 <http://www.mushclient.com/forum/bbshowpost.php?bbsubject_id=10430>
 
-## How do I lock my layout so that I don't accidentally drag my miniwindows out of place?
+## How do I lock my layout so that I don't accidentally drag my miniwindows out of place, or save/restore layouts?
 See here for details on that feature of the layout plugin:
 
-[[Main-output-layout#how-do-i-lock-my-layout]]
+[[Main-output-layout#how-do-i-locksaverestore-my-layout]]
 
 ## How do I remove or change the Aardwolf logo background image in the main output?
 The image file being used is `MUSHclient/worlds/plugins/images/aardbg13.png`

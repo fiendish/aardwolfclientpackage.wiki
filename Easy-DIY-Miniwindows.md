@@ -80,3 +80,39 @@ To add a line of Aardwolf color coded text, call `my_window:add_color_line(color
 To add a line of MUSHclient styles, call `my_window:add_styles(styles)`.
 
 To clear the text contents, call `my_window:clear()`.
+
+# Demo
+
+```Lua
+require "themed_miniwindows"
+my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "center", true, 1)
+```
+
+[[images/basic_center_true_1.png|alt=Screenshot of miniwindow demo]]
+
+```Lua
+require "themed_miniwindows"
+win = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "left", false, 2)
+```
+
+[[images/basic_left_false_2.png|alt=Screenshot of miniwindow demo]]
+
+```Lua
+require "themed_miniwindows"
+win = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, false)
+for i=1,10 do
+      win:add_color_line(tostring(i).."@WFoo@RFoo@MFoo@CFoo")
+end
+```
+
+[[images/text_center_false_true_false.png|alt=Screenshot of miniwindow demo]]
+
+```Lua
+require "themed_miniwindows"
+win = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, true)
+for i=1,100 do
+      win:add_color_line(tostring(i).."@WFoo@RFoo@MFoo@CFoo")
+end
+```
+
+[[images/text_center_false_true_true.png|alt=Screenshot of miniwindow demo]]

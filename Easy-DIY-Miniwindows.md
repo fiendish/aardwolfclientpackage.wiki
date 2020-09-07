@@ -92,16 +92,16 @@ my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "center
 
 ```Lua
 require "themed_miniwindows"
-win = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "left", false, 2)
+my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "left", false, 2)
 ```
 
 [[images/basic_left_false_2.png|alt=Screenshot of miniwindow demo]]
 
 ```Lua
 require "themed_miniwindows"
-win = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, false)
+my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, false)
 for i=1,10 do
-      win:add_color_line(tostring(i).."@WFoo@RFoo@MFoo@CFoo")
+      my_window:add_color_line(tostring(i).."@WFoo@RFoo@MFoo@CFoo")
 end
 ```
 
@@ -109,9 +109,9 @@ end
 
 ```Lua
 require "themed_miniwindows"
-win = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, true)
+my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, true)
 for i=1,100 do
-      win:add_color_line(tostring(i).."@WFoo@RFoo@MFoo@CFoo")
+      my_window:add_color_line(tostring(i).."@WFoo@RFoo@MFoo@CFoo")
 end
 ```
 

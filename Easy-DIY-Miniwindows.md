@@ -41,7 +41,7 @@ To resize my_window without dragging the corner, call `my_window:resize(width, h
 
 To show/hide my_window, call `my_window:show()` or `my_window:hide()`.
 
-To get my_window's special WindowMenu objects, call `my_window:get_menu_items()`. It returns a string and a numerically-indexed table of functions. You are expected to always prefix your WindowMenu strings with "!" in order to use the numeric indexes.
+To get my_window's special WindowMenu objects, call `my_window:get_menu_items()`. It returns a string and a numerically-indexed table of functions. You are expected to always prefix your WindowMenu strings with "!" in order to use the numeric indexes. If you don't know what that means, feel free to ask Fiendish in-game.
 
 To change Z-order of my_window without using the right-click menu, call `my_window:bring_to_front()` or `my_window:send_to_back()`.
 

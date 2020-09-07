@@ -23,10 +23,11 @@ If you're running a GNU/Linux distribution, visit https://wiki.winehq.org/Downlo
 ## Running MUSHclient in a virtual machine
 
 ### What is a virtual machine?
+
 Unlike Wine, where you do not need to actually install Windows to use Windows software, setting up a virtual machine means essentially creating a whole virtual computer running a second operating system that runs inside of your main operating system. Popular virtual machine software for the Mac includes [VirtualBox](http://www.virtualbox.org/), [VMware Fusion](http://www.vmware.com/products/fusion/overview.html), [Parallels Desktop](http://www.parallels.com/products/desktop/). Of those three, [VirtualBox](http://www.virtualbox.org/) has the significant benefit that it is [free/open source software](https://secure.wikimedia.org/wikipedia/en/wiki/Free_software) and doesn't cost anything.
 
-### How do I install a virtual machine on a Mac?
+### How do I install a virtual machine?
 Requirements:
- * A Mac with an x86 CPU (All Macs since 2007 have x86 CPUs). Older PPC or ancient 68k Macs cannot run modern virtual machine software.
+ * A Mac or GNU/Linux PC with an x86 CPU from the last few decades (Macs from before 2007 cannot use Wine).
 
 After installing your virtual machine host software, you will need to install Windows as a guest operating system. Whichever software you choose will walk you through this process. After installing Windows inside your virtual machine, you will have a fully functional secondary operating system inside of which you can then download and run the Aardwolf MUSHclient Package.

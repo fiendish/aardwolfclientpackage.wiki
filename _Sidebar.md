@@ -9,7 +9,6 @@ Project Details
 
 Guide/FAQs
 * [[FAQ]]
-* [[Miniwindow Basics]]
 * [[Writing Aliases]]
 * [[Writing Macros]]
 * [[Writing Triggers]]
@@ -18,6 +17,8 @@ Guide/FAQs
 * [[Command Line Aliases and Triggers]]
 * [[Converting Scripts]]
 * [[GMCP-only Channels]]
+* [[Miniwindow Basics]]
+* [[Easy DIY Miniwindows!]]
 
 Featured Components
 * [[ASCII automap]]

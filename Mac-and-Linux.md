@@ -7,16 +7,18 @@ I (Fiendish) run the Aardwolf MUSHclient Package on both Linux and Mac OS (Intel
 ### What is Wine?
 [WineHQ](http://www.winehq.org) describes it in the following basic way: "Wine lets you run Windows software on other operating systems. With Wine, you can install and run these applications just like you would in Windows."
 
-You can also see the [Wikipedia entry for Wine_(software)](https://secure.wikimedia.org/wikipedia/en/wiki/Wine_(software)) to learn more.
-
 One of the major benefits of using Wine is that you do not need to install Windows.
 
 ### How do I install Wine?
 
 Requirements:
- * A computer with an x86 CPU (All Macs made since 2007 have x86 CPUs). Older PPC or ancient 68k Macs cannot use Wine.
+ * A Mac or GNU/Linux PC with an x86 CPU from the last few decades (Macs from before 2007 cannot use Wine).
 
-Visit https://wine-staging.com/installation.html for instructions for installing Wine on various platforms.
+If you have macOS 10.8-10.14 visit https://dl.winehq.org/wine-builds/macosx/download.html (I prefer the "Staging" version)
+
+If you have macOS 10.15 or later, visit https://www.playonmac.com/en/ (free) or https://www.codeweavers.com/products/crossover-mac (commercial)
+
+If you're running a GNU/Linux distribution, visit https://wiki.winehq.org/Download (I prefer the "Staging" version)
 
 ## Running MUSHclient in a virtual machine
 

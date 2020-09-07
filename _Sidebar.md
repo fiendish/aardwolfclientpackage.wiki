@@ -30,7 +30,6 @@ Featured Components
 * [[Stats window]]
 * [[Bigmap display]]
 * [[Main output layout]]
-* [[New user welcome]]
 * [[Automatic update checker]]
 * [[Miniwindow Color Themes]]
 

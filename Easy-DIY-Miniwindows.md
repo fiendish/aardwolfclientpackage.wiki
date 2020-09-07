@@ -141,7 +141,19 @@ end
 ```Lua
 require "themed_miniwindows"
 my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "center", true, 1)
-my_window:add_3d_text_button("testbutton", my_window.bodyleft + 20, my_window.bodytop + 20, "BUTTON GO ZOOM", false, nil, function(flags, button_id) print("CLICKED", button_id) end, function(flags, button_id) print("RELEASED", button_id) end, nil, 5, 5)
+my_window:add_3d_text_button(
+   "testbutton",
+   my_window.bodyleft + 20,
+   my_window.bodytop + 20,
+   "BUTTON GO ZOOM",
+   false,
+   nil,
+   function(flags, button_id) print("CLICKED", button_id) end,
+   function(flags, button_id) print("RELEASED", button_id) end,
+   nil,
+   5,
+   5
+)
 ```
 
 [[images/button_go_zoom.png|alt=Screenshot of miniwindow demo]]

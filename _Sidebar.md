@@ -9,7 +9,7 @@ Project Details
 
 Guide/FAQs
 * [[FAQ]]
-* [[Teach me about miniwindows!]]
+* [[Miniwindow Basics]]
 * [[Writing Aliases]]
 * [[Writing Macros]]
 * [[Writing Triggers]]

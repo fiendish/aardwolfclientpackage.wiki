@@ -1,0 +1,82 @@
+The Aardwolf MUSHclient Package now includes special Lua code modules to bypass most or all of the horrible complexity of making miniwindows for your plugins.
+
+# Instructions
+
+First, your plugin must be written in Lua. If you don't like Lua, I'm sorry.
+
+Add `require "themed_miniwindows"` at the top of your plugin's script section.
+
+To make a basic miniwindow, call:
+
+```Lua
+my_window = ThemedBasicWindow(
+   id,                    -- string, required, a unique identifier for this window
+   default_left_position, -- integer, required, where to put it if the player hasn't moved it
+   default_top_position,  -- integer, required, where to put it if the player hasn't moved it
+   default_width,         -- integer, required, how big to make it if the player hasn't moved it
+   default_height,        -- integer, required, how big to make it if the player hasn't moved it
+   title,                 -- string, optional (nil means no titlebar), text to put into the title
+   title_alignment,       -- string, optional (default is "center"), "left", "center", or "right"
+   is_temporary,          -- boolean, optional (default is false), true adds a close button in the top left
+   resizer_type,          -- nil/integer, optional (default is nil), nil for non-resizeable, 1 for demi, 2 for full
+   do_while_resizing,     -- function, optional (default is nil), display function to call while resizing
+   do_after_resizing,     -- function, optional (default is nil), display function to call after resizing is done
+   do_on_delete,          -- function, optional (default is nil), cleanup function to call when closed/deleted
+   title_font_name,       -- string, optional (default is Dina), override the default font name
+   title_font_size        -- integer, optional (default is 10), override the default font size
+)
+```
+
+Then draw whatever you want within the bounds of `my_window.bodyleft`, `my_window.bodytop`, `my_window.bodyright`, and `my_window.bodybottom` using the standard miniwindow drawing functions.
+
+Put all of your drawing code into one function and assign it as `do_after_resizing` and `do_while_resizing` above. If your drawing is too slow for smooth resizing, make a smaller faster function and assign that as `do_while_resizing` instead.
+
+If you need to reapply the window dressing (e.g. maybe you want to paint content partially behind the resizer widget), call `my_window:dress_window()`.
+
+To delete my_window, call `my_window:delete()`.
+
+To reset my_window to its default position and size, call `my_window:reset()`.
+
+To resize my_window without dragging the corner, call `my_window:resize(width, height)`.
+
+To show/hide my_window, call `my_window:show()` or `my_window:hide()`.
+
+To get my_window's special WindowMenu objects, call `my_window:get_menu_items()`. It returns a string and a numerically-indexed table of functions. You are expected to always prefix your WindowMenu strings with "!" in order to use the numeric indexes.
+
+To change Z-order of my_window without using the right-click menu, call `my_window:bring_to_front()` or `my_window:send_to_back()`.
+
+To make a text miniwindow, call:
+
+```Lua
+
+my_window = ThemedTextWindow(
+   id,                    -- string, required, a unique identifier for this window
+   default_left_position, -- integer, required, where to put it if the player hasn't moved it
+   default_top_position,  -- integer, required, where to put it if the player hasn't moved it
+   default_width,         -- integer, required, how big to make it if the player hasn't moved it
+   default_height,        -- integer, required, how big to make it if the player hasn't moved it
+   title,                 -- string, optional (nil means no titlebar), text to put into the title
+   title_alignment,       -- string, optional (default is "center"), "left", "center", or "right"
+   is_temporary,          -- boolean, optional (default is false), true adds a close button in the top left
+   resizeable,            -- boolean, optional (default is false), make the window resizeable
+   text_scrollable,       -- boolean, optional (default is false), add a scrollbar and mousewheel scrolling
+   text_selectable,       -- boolean, optional (default is false), make the text selectable
+   text_copyable,         -- boolean, optional (default is false), make the text copyable via right-click
+   url_hyperlinks,        -- boolean, optional (default is false), turn detected URLs into clickable links
+   autowrap,              -- boolean, optional (default is false), automatically wrap text lines that are too wide
+   title_font_name,       -- string, optional (default is Dina), override the title font name
+   title_font_size,       -- integer, optional (default is 10), override the title font size
+   text_font_name,        -- string, optional (default is Dina), override the body text font name
+   text_font_size,        -- integer, optional (default is 10), override the body text font size
+   text_max_lines,        -- integer, optional (default is 1000), maximum number of text lines to keep
+   text_padding           -- integer, optional (default is 5 pixels), space between text and miniwindow frame
+)
+```
+
+In addition to all of the functions from ThemedBasicWindow, ThemedTextWindow also has:
+
+To add a line of Aardwolf color coded text, call `my_window:add_color_line(color_text)`.
+
+To add a line of MUSHclient styles, call `my_window:add_styles(styles)`.
+
+To clear the text contents, call `my_window:clear()`.

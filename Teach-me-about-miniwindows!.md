@@ -6,9 +6,7 @@ Ok. Let's cover this in two sections...
 
 Miniwindows are graphical elements added to MUSHclient by scripts that mimic small floating windows that can be moved around the screen. In the Screen Reader version of the package, these are hidden so they don't get in the way. 
 
-Miniwindows in the package all share certain characteristics with each other that are introduced in tips #2 and #3 in the center of the [[welcome message box|New-user-welcome]] that pops up the first time you run the package.
-
-[[images/newconnectioncircled.png]]
+Miniwindows in the package all share certain characteristics with each other.
 
 ### Dragging/Moving
 
@@ -20,7 +18,7 @@ In order to move the miniwindows around, find the part of the miniwindow where t
 
 ### Resizing
 
-Nearly every miniwindow in this package is in some way resizable to your own preference by dragging the resize widget in the lower-right corner of the miniwindow. The resize widget looks like this: [[images/resizer.png]]
+Nearly every miniwindow in this package is in some way resizable to your own preference by dragging the resize widget in the lower-right corner of the miniwindow. The resize widget looks something like this: [[images/resizer.png]]
 
 When you move the mouse over the resize widget, the cursor will change to a pair of opposing diagonal arrows to indicate that the miniwindow can be resized by dragging there, like this: [[images/resizecursor.png]]
 
@@ -34,7 +32,7 @@ Here's just one example:
 
 ### Controllable Z-order
 
-Z-order is the order in which miniwindows are drawn on top of each other. In traditional coordinates, X is left/right, Y is up/down, and Z is in/out of the screen. A new feature in the plugins included in this package is the ability to make any of them jump in front of or behind all the others. In the example below, the player has the channel capture window hiding behind the ASCII map.
+Z-order is the order in which miniwindows are drawn on top of each other. In traditional coordinates, X is left/right, Y is up/down, and Z is in/out of the screen. A special feature in the plugins included in this package is the ability to make any of them jump in front of or behind all the others. In the example below, the player has the channel capture window hiding behind the ASCII map.
 
 [[images/zorderexample1.png]]
 
@@ -48,7 +46,7 @@ Selecting "Bring To Front" from the right-click menu on the channel capture wind
 
 You can lock and unlock your miniwindow layout at any time. See here for more information:
 
-[[Main-output-layout#how-do-i-lock-my-layout|Main-output-layout#how-do-i-lock-my-layout]]
+[[Main-output-layout#how-do-i-locksaverestore-my-layout|Main-output-layout#how-do-i-locksaverestore-my-layout]]
 
 ## Miniwindows: A Technical Overview
 

@@ -6,7 +6,7 @@ First, your plugin must be written in Lua. If you don't like Lua, I'm sorry.
 
 Add `require "themed_miniwindows"` at the top of your plugin's script section.
 
-To make a basic miniwindow, call:
+## To make a basic miniwindow, call:
 
 ```Lua
 my_window = ThemedBasicWindow(
@@ -47,7 +47,7 @@ To get my_window's special WindowMenu objects, call `my_window:get_menu_items()`
 
 To change Z-order of my_window without using the right-click menu, call `my_window:bring_to_front()` or `my_window:send_to_back()`.
 
-To make a text miniwindow, call:
+## To make a text miniwindow, call:
 
 ```Lua
 
@@ -82,6 +82,25 @@ To add a line of Aardwolf color coded text, call `my_window:add_color_line(color
 To add a line of MUSHclient styles, call `my_window:add_styles(styles)`.
 
 To clear the text contents, call `my_window:clear()`.
+
+## To add clickable 3D buttons, call
+
+```Lua
+my_window:add_3d_text_button(
+   id,                 -- string, required, a unique identifier for this button
+   left,               -- integer, optional (default is my_win.bodyleft), where to put it in the window
+   top,                -- integer, optional (default is my_win.bodytop), where to put it in the window
+   text,               -- string, optional (default is nothing), what to write on the button
+   utf8,               -- boolean, optional (default is false), whether the text should be interpreted as utf8
+   tooltip,            -- string, optional (default is none), mouseover tooltip
+   mousedown_callback, -- function, optional (default is none), function to call when the button is pressed down
+   mouseup_callback,   -- function, optional (default is none), function to call when the pressed button is released
+   font,               -- string, optional (default is my_win.title_font), which font to use
+   x_padding,          -- integer, optional, how much space between the button text and the edge of the button
+   y_padding           -- integer, optional, how much space between the button text and the edge of the button
+)
+
+```
 
 # Demo
 
@@ -118,3 +137,18 @@ end
 ```
 
 [[images/text_center_false_true_true.png|alt=Screenshot of miniwindow demo]]
+
+```Lua
+require "themed_miniwindows"
+my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "center", true, 1)
+my_window:add_3d_text_button("testbutton", my_window.bodyleft + 20, my_window.bodytop + 20, "BUTTON GO ZOOM", false, nil, function(flags, button_id) print("CLICKED", button_id) end, function(flags, button_id) print("RELEASED", button_id) end, nil, 5, 5)
+```
+
+[[images/button_go_zoom.png|alt=Screenshot of miniwindow demo]]
+
+Clicking the button prints:
+
+> CLICKED testbutton
+>
+> RELEASED testbutton
+

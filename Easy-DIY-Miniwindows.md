@@ -88,8 +88,8 @@ To clear the text contents, call `my_window:clear()`.
 ```Lua
 my_window:add_3d_text_button(
    id,                 -- string, required, a unique identifier for this button
-   left,               -- integer, optional (default is my_win.bodyleft), where to put it in the window
-   top,                -- integer, optional (default is my_win.bodytop), where to put it in the window
+   left,               -- integer, optional (default is my_window.bodyleft), where to put it in the window
+   top,                -- integer, optional (default is my_window.bodytop), where to put it in the window
    text,               -- string, optional (default is nothing), what to write on the button
    utf8,               -- boolean, optional (default is false), whether the text should be interpreted as utf8
    tooltip,            -- string, optional (default is none), mouseover tooltip

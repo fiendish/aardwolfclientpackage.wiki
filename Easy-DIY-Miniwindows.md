@@ -29,7 +29,9 @@ my_window = ThemedBasicWindow(
 
 Then draw whatever you want within the bounds of `my_window.bodyleft`, `my_window.bodytop`, `my_window.bodyright`, and `my_window.bodybottom` using the standard miniwindow drawing functions.
 
-Put all of your drawing code into one function and assign it as `do_after_resizing` and `do_while_resizing` above. If your drawing is too slow for smooth resizing, make a smaller faster function and assign that as `do_while_resizing` instead.
+Put all of your custom drawing code into one function and assign it as `do_after_resizing` and `do_while_resizing` above. If your drawing is too slow for smooth resizing, make a smaller faster function and assign that as `do_while_resizing` instead.
+
+Drawing to miniwindows does not automatically update the screen, so _after_ your custom drawing code is finished, you may want to do `CallPlugin("abc1a0944ae4af7586ce88dc", "BufferedRepaint")`.
 
 If you need to reapply the window dressing (e.g. maybe you want to paint content partially behind the resizer widget), call `my_window:dress_window()`.
 

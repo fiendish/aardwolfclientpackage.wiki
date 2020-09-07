@@ -35,7 +35,7 @@ Drawing to miniwindows does not automatically update the screen, so _after_ your
 
 If you need to reapply the window dressing (e.g. maybe you want to paint content partially behind the resizer widget), call `my_window:dress_window()`.
 
-To delete my_window, call `my_window:delete()`.
+To delete my_window, call `my_window:delete()`. Creating a new easy miniwindow with the same unique identifier will replace the previous one, so if you're just re-creating an existing one, there's no need to call delete() on it first.
 
 To reset my_window to its default position and size, call `my_window:reset()`.
 

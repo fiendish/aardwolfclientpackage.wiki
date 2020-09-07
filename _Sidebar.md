@@ -18,7 +18,7 @@ Guide/FAQs
 * [[Converting Scripts]]
 * [[GMCP-only Channels]]
 * [[Miniwindow Basics]]
-* [[Easy DIY Miniwindows!]]
+* [[Easy DIY Miniwindows]]
 
 Featured Components
 * [[ASCII automap]]

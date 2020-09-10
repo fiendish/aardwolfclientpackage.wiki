@@ -27,25 +27,25 @@ my_window = ThemedBasicWindow(
 )
 ```
 
-Then draw whatever you want within the bounds of `my_window.bodyleft`, `my_window.bodytop`, `my_window.bodyright`, and `my_window.bodybottom` using the standard miniwindow drawing functions.
+Then draw whatever you want within the bounds of `my_window.bodyleft`, `my_window.bodytop`, `my_window.bodyright`, and `my_window.bodybottom` using the standard miniwindow drawing functions. There is no protection against you drawing on top of the window frame (titlebar, border, etc). You must protect yourself and stay within the lines. Get your magnifying glass out and make sure you don't accidentally draw over the edges.
 
 Put all of your custom drawing code into one function and assign it as `do_after_resizing` and `do_while_resizing` above. If your drawing is too slow for smooth resizing, make a smaller faster function and assign that as `do_while_resizing` instead.
 
-Drawing to miniwindows does not automatically update the screen, so _after_ your custom drawing code is finished, you may want to do `CallPlugin("abc1a0944ae4af7586ce88dc", "BufferedRepaint")`.
+Drawing to miniwindows does not automatically update the screen, so _after_ your custom drawing code is finished, you may want to do `CallPlugin("abc1a0944ae4af7586ce88dc", "BufferedRepaint")`. This code will handle it for you during resizing, but not at other times.
 
 If you need to reapply the window dressing (e.g. maybe you want to paint content partially behind the resizer widget), call `my_window:dress_window()`.
 
 To delete my_window, call `my_window:delete()`. Creating a new easy miniwindow with the same unique identifier will replace the previous one, so if you're just re-creating an existing one, there's no need to call delete() on it first.
 
-To reset my_window to its default position and size, call `my_window:reset()`.
+Easy miniwindows will remember their size and location automatically if the player moves them around or resizes them. To reset my_window to its default position and size, call `my_window:reset()`.
 
-To resize my_window without dragging the corner, call `my_window:resize(width, height)`.
+To programmatically resize my_window without dragging the corner, call `my_window:resize(width, height)`.
 
 To show/hide my_window, call `my_window:show()` or `my_window:hide()`.
 
-To get my_window's special WindowMenu objects, call `my_window:get_menu_items()`. It returns a string and a numerically-indexed table of functions. You are expected to always prefix your WindowMenu strings with "!" in order to use the numeric indexes. If you don't know what that means, feel free to ask Fiendish in-game.
+To get my_window's special WindowMenu objects (it comes pre-made with a right-click menu with commands to move the window to the front/back), call `my_window:get_menu_items()`. It returns a string and a numerically-indexed table of functions. You are expected to always prefix your WindowMenu strings with "!" in order to use the numeric indexes. If you want to override the hotspot that creates the right-click menu, you can optionally use these to migrate the built-in menu options into your own custom menu. If you don't know what this means or are confused, feel free to ask Fiendish in-game.
 
-To change Z-order of my_window without using the right-click menu, call `my_window:bring_to_front()` or `my_window:send_to_back()`.
+To change Z-order (front/back placement) of my_window without using the right-click menu, call `my_window:bring_to_front()` or `my_window:send_to_back()`.
 
 ## To make a text miniwindow, call:
 

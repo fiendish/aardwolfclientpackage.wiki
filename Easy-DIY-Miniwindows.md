@@ -116,6 +116,8 @@ require "themed_miniwindows"
 my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "left", false, 2)
 ```
 
+This is just a demo. Don't actually use resizer type 2 without a scrollbar. It's ugly.
+
 [[images/basic_left_false_2.png|alt=Screenshot of miniwindow demo]]
 
 ---

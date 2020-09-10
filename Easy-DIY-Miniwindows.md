@@ -77,9 +77,7 @@ my_window = ThemedTextWindow(
 
 In addition to all of the functions from ThemedBasicWindow, ThemedTextWindow also has:
 
-To add a line of Aardwolf color coded text, call `my_window:add_color_line(color_text)`.
-
-To add a line of MUSHclient styles, call `my_window:add_styles(styles)`.
+To add a text string with Aardwolf color codes embedded or to add runs of MUSHclient styles, call `my_window:add_text(string_or_styles)`. This also accepts multiple lines at once.
 
 To clear the text contents, call `my_window:clear()`.
 

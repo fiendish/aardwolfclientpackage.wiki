@@ -77,7 +77,7 @@ my_window = ThemedTextWindow(
 
 In addition to all of the functions from ThemedBasicWindow, ThemedTextWindow also has:
 
-To add a text string with Aardwolf color codes embedded or to add runs of MUSHclient styles, call `my_window:add_text(string_or_styles)`. This also accepts multiple lines at once either by embedding "\n" in your text string or nesting multiple style tables in an enclosing table.
+To add a text string with Aardwolf color codes embedded or to add runs of MUSHclient styles, call `my_window:add_text(string_or_styles)`. This also accepts multiple lines at once either by embedding "\n" in your text string or nesting multiple stylerun tables in an enclosing table. (There are demos of this below.)
 
 To clear the text contents, call `my_window:clear()`.
 
@@ -120,7 +120,7 @@ my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "left",
 require "themed_miniwindows"
 my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, false)
 for i=1,10 do
-      my_window:add_color_line(tostring(i).."@WFoo@RFoo@MFoo@CFoo")
+   my_window:add_color_line(tostring(i).."@WFoo@RFoo@MFoo@CFoo")
 end
 ```
 
@@ -130,7 +130,7 @@ end
 require "themed_miniwindows"
 my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, true)
 for i=1,100 do
-      my_window:add_color_line(tostring(i).."@WFoo@RFoo@MFoo@CFoo")
+   my_window:add_color_line(tostring(i).."@WFoo@RFoo@MFoo@CFoo")
 end
 ```
 
@@ -162,3 +162,42 @@ Clicking the button prints:
 >
 > RELEASED testbutton
 
+```Lua
+require "themed_miniwindows"
+my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, true)
+for i=1,100 do
+   my_window:add_text("1234567890\n@R0987654321")  -- \n means new line
+end
+```
+
+[[images/multiline_text.png|alt=Screenshot of miniwindow demo]]
+
+
+```Lua
+require "themed_miniwindows"
+my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, true)
+styles = {                    -- begin multiple lines
+   {                          -- begin line
+      {                       -- begin style in line
+         bold=false,
+         backcolour=0,
+         length=11,
+         textcolour=12632256,
+         text="1234567890"
+      }                       -- end style in line
+   },{                        -- end line, begin new line
+      {                       -- begin style in line
+         bold=true,
+         backcolour=0,
+         length=10,
+         textcolour=255,
+         text="0987654321"
+      }                       -- end style in line
+   }                          -- end line
+}                             -- end multiple lines
+for i=1,100 do
+   my_window:add_text(styles)
+end
+```
+
+[[images/multiline_text.png|alt=Screenshot of miniwindow demo]]

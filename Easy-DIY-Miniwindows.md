@@ -100,7 +100,7 @@ my_window:add_3d_text_button(
 
 ```
 
-# Demo
+# Demos
 
 ```Lua
 require "themed_miniwindows"
@@ -109,12 +109,16 @@ my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "center
 
 [[images/basic_center_true_1.png|alt=Screenshot of miniwindow demo]]
 
+---
+
 ```Lua
 require "themed_miniwindows"
 my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "left", false, 2)
 ```
 
 [[images/basic_left_false_2.png|alt=Screenshot of miniwindow demo]]
+
+---
 
 ```Lua
 require "themed_miniwindows"
@@ -126,6 +130,8 @@ end
 
 [[images/text_center_false_true_false.png|alt=Screenshot of miniwindow demo]]
 
+---
+
 ```Lua
 require "themed_miniwindows"
 my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, true)
@@ -135,6 +141,8 @@ end
 ```
 
 [[images/text_center_false_true_true.png|alt=Screenshot of miniwindow demo]]
+
+---
 
 ```Lua
 require "themed_miniwindows"
@@ -162,6 +170,8 @@ Clicking the button prints:
 >
 > RELEASED testbutton
 
+---
+
 ```Lua
 require "themed_miniwindows"
 my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, true)
@@ -170,8 +180,7 @@ for i=1,100 do
 end
 ```
 
-[[images/multiline_text.png|alt=Screenshot of miniwindow demo]]
-
+or
 
 ```Lua
 require "themed_miniwindows"

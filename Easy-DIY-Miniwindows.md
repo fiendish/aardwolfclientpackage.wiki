@@ -29,9 +29,11 @@ my_window = ThemedBasicWindow(
 
 Then draw whatever you want within the bounds of `my_window.bodyleft`, `my_window.bodytop`, `my_window.bodyright`, and `my_window.bodybottom` using the standard miniwindow drawing functions. There is no protection against you drawing on top of the window frame (titlebar, border, etc). You must protect yourself and stay within the lines. Get your magnifying glass out and make sure you don't accidentally draw over the edges.
 
-Put all of your custom drawing code into one function and assign it as `do_after_resizing` and `do_while_resizing` above. If your drawing is too slow for smooth resizing, make a smaller faster function and assign that as `do_while_resizing` instead.
+If your miniwindow is resizable, put all of your custom drawing code into one function and assign it as `do_after_resizing` and `do_while_resizing` above. If your drawing is too slow for smooth resizing, make a smaller faster function and assign that as `do_while_resizing` instead.
 
-Drawing to miniwindows does not automatically update the screen, so _after_ your custom drawing code is finished, you may want to do `CallPlugin("abc1a0944ae4af7586ce88dc", "BufferedRepaint")`. This code will handle it for you during resizing, but not at other times.
+Drawing to miniwindows does not automatically update the screen, so _after_ your custom drawing code is finished, you _may_ want to do `CallPlugin("abc1a0944ae4af7586ce88dc", "BufferedRepaint")`. This code will handle it for you during resizing, but not necessarily at other times.
+
+If you need to blank out the body of the window, call `my_window:blank()`.
 
 If you need to reapply the window dressing (e.g. maybe you want to paint content partially behind the resizer widget), call `my_window:dress_window()`.
 
@@ -167,33 +169,28 @@ This is just a demo. Don't actually use resizer type 2 without a scrollbar. It's
 
 ---
 
+You can draw whatever you want on the window as long as you follow a few rules like staying within the body boundaries. Because this window is resizable, we're going to put all of our drawing code into a special drawing function that will get run during and immediately after resizing.
+
 ```Lua
 require "themed_miniwindows"
-my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, false)
-for i=1,10 do
-   my_window:add_color_line(tostring(i).."@WFoo@RFoo@MFoo@CFoo")
+function my_draw()
+   my_window:blank()
+   WindowRectOp(my_window.id, 2, my_window.bodyleft+20, my_window.bodytop+20, my_window.bodyright-20, my_window.bodybottom-20, ColourNameToRGB("green"))
 end
+my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "center", true, 1, my_draw, my_draw)
+my_draw()
+my_window:dress_window()
 ```
 
-[[images/text_center_false_true_false.png|alt=Screenshot of miniwindow demo]]
+[[images/greenrect.png|alt=Screenshot of miniwindow demo]]
 
 ---
 
-```Lua
-require "themed_miniwindows"
-my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, true)
-for i=1,100 do
-   my_window:add_color_line(tostring(i).."@WFoo@RFoo@MFoo@CFoo")
-end
-```
-
-[[images/text_center_false_true_true.png|alt=Screenshot of miniwindow demo]]
-
----
+Need clickable 3D buttons? There's a special function for adding them. This window isn't resizable so here we don't need to use a special drawing function.
 
 ```Lua
 require "themed_miniwindows"
-my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "center", true, 1)
+my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "center", true)
 my_window:add_3d_text_button(
    "testbutton",
    my_window.bodyleft + 20,
@@ -219,11 +216,41 @@ Clicking the button prints:
 
 ---
 
+If all you want is to simply capture text, ThemedTextWindow is a specialized window just for that.
+
+```Lua
+require "themed_miniwindows"
+my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, false)
+for i=1,10 do
+   my_window:add_text(tostring(i).."@WFoo@RFoo@MFoo@CFoo")
+end
+```
+
+[[images/text_center_false_true_false.png|alt=Screenshot of miniwindow demo]]
+
+---
+
+To make the text scrollable, activate scrolling.
+
 ```Lua
 require "themed_miniwindows"
 my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, true)
 for i=1,100 do
-   my_window:add_text("1234567890\n@R0987654321")  -- \n means new line
+   my_window:add_text(tostring(i).."@WFoo@RFoo@MFoo@CFoo")
+end
+```
+
+[[images/text_center_false_true_true.png|alt=Screenshot of miniwindow demo]]
+
+---
+
+Added text doesn't have to be one line. You can include "\n" newlines too or use a sequence of lines of styles instead.
+
+```Lua
+require "themed_miniwindows"
+my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, true)
+for i=1,100 do
+   my_window:add_text("@w1234567890\n@R0987654321")  -- \n means new line
 end
 ```
 

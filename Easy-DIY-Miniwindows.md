@@ -116,7 +116,7 @@ You can have colorized window titles with multiple lines (use $C to set color ba
 ```Lua
 require "themed_miniwindows"
 my_window = ThemedBasicWindow(
-    "testwindow", 100, 100, 200, 150, "He@x123llo\n@GHe$Cllo", "center", true, 1
+   "testwindow", 100, 100, 200, 150, "He@x123llo\n@GHe$Cllo", "center", true, 1
 )
 ```
 

@@ -176,14 +176,23 @@ require "themed_miniwindows"
 
 function my_draw()
    my_window:blank()
-   WindowRectOp(my_window.id, 2, my_window.bodyleft+20, my_window.bodytop+20, my_window.bodyright-20, my_window.bodybottom-20, ColourNameToRGB("green"))
+   WindowRectOp(
+      my_window.id, 2, my_window.bodyleft+20, my_window.bodytop+20, 
+      my_window.bodyright-20, my_window.bodybottom-20, ColourNameToRGB("green")
+   )
 end
 
-my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "center", true, 1, my_draw, my_draw)
+my_window = ThemedBasicWindow(
+   "testwindow", 100, 100, 200, 150, "Hello", "center", true, 1, my_draw, my_draw
+)
+
+-- Draw our stuff.
 my_draw()
 
--- While the resize routine re-dresses the window after calling my_draw automatically, calling my_draw manually doesn't.
--- Since my_draw draws over the area where the resize widget is, calling dress_window once manually here puts it back.
+-- While the resize routine re-dresses the window after calling my_draw automatically,
+-- calling my_draw manually doesn't.
+-- And since my_draw draws over the area where the resize widget is, calling dress_window 
+-- once manually here draws the resize widget again.
 my_window:dress_window()
 ```
 

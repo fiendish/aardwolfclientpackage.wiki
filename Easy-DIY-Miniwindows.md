@@ -124,6 +124,34 @@ my_window = ThemedBasicWindow(
 
 ---
 
+Titles can also be one or more lines of styles.
+
+require "themed_miniwindows"
+title_styles = {
+   {
+      {
+         bold=false,
+         backcolour=0,
+         length=11,
+         textcolour=12632256,
+         text="Hello"
+      }
+   },{
+      {
+         bold=true,
+         backcolour=0,
+         length=10,
+         textcolour=255,
+         text="Hello"
+      }
+   }
+}
+my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, title_styles, "center", true, 1)
+
+[[images/basic_center_true_1_multiline_styles.png|alt=Screenshot of miniwindow demo]]
+
+---
+
 Alternate resizer style.
 
 ```Lua

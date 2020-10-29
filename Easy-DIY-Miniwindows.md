@@ -173,12 +173,17 @@ You can draw whatever you want on the window as long as you follow a few rules l
 
 ```Lua
 require "themed_miniwindows"
+
 function my_draw()
    my_window:blank()
    WindowRectOp(my_window.id, 2, my_window.bodyleft+20, my_window.bodytop+20, my_window.bodyright-20, my_window.bodybottom-20, ColourNameToRGB("green"))
 end
+
 my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "center", true, 1, my_draw, my_draw)
 my_draw()
+
+-- While the resize routine re-dresses the window after calling my_draw automatically, calling my_draw manually doesn't.
+-- Since my_draw draws over the area where the resize widget is, calling dress_window once manually here puts it back.
 my_window:dress_window()
 ```
 

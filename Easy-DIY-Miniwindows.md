@@ -126,6 +126,7 @@ my_window = ThemedBasicWindow(
 
 Titles can also be one or more lines of styles.
 
+```Lua
 require "themed_miniwindows"
 title_styles = {
    {
@@ -147,6 +148,7 @@ title_styles = {
    }
 }
 my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, title_styles, "center", true, 1)
+```
 
 [[images/basic_center_true_1_multiline_styles.png|alt=Screenshot of miniwindow demo]]
 

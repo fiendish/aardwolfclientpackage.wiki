@@ -124,6 +124,8 @@ my_window = ThemedBasicWindow(
 
 ---
 
+Alternate resizer style.
+
 ```Lua
 require "themed_miniwindows"
 my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "left", false, 2)

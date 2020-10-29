@@ -154,7 +154,7 @@ my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, title_styles, "c
 
 ---
 
-Alternate resizer style.
+Alternate resizer style and title aligned to the left.
 
 ```Lua
 require "themed_miniwindows"

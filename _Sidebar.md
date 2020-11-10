@@ -18,7 +18,6 @@ Guide/FAQs
 * [[Converting Scripts]]
 * [[GMCP-only Channels]]
 * [[Miniwindow Basics]]
-* [[Easy DIY Miniwindows]]
 
 Featured Components
 * [[ASCII automap]]
@@ -33,6 +32,7 @@ Featured Components
 * [[Main output layout]]
 * [[Automatic update checker]]
 * [[Miniwindow Color Themes]]
+* [[Easy DIY Miniwindows]]
 
 Required Plugins (do not uninstall)
 * [[GMCP Handler]]

@@ -44,14 +44,18 @@ Selecting "Bring To Front" from the right-click menu on the channel capture wind
 
 ### Lockable Layout
 
-You can lock and unlock your miniwindow layout at any time. See here for more information:
+You can lock and unlock your miniwindow layout at any time. Read this for more information:
 
-[[Main-output-layout#how-do-i-locksaverestore-my-layout|Main-output-layout#how-do-i-locksaverestore-my-layout]]
+[[How do I lock/save/restore my layout?|Main-output-layout#how-do-i-locksaverestore-my-layout]]
 
 ## Miniwindows: A Technical Overview
 
 A "miniwindow" is the MUSHclient term for using a region of the screen for graphics, text, and mouse-event handlers that are technically part of but visually distinct from the main text output from the game.
 
-[Click here for an introduction to using miniwindows in your own scripts.](http://mushclient.com/mushclient/mw_intro.htm)
+[Click here for an introduction to miniwindows](http://mushclient.com/mushclient/mw_intro.htm)
 
 Miniwindows are not actually windows, though they can be made to behave like windows. They are in fact technically just elaborate blocks of pixels drawn on top of the main output area. The very first miniwindows were all stuck in place, fixed size, and nearly monochromatic. As time went on and developers got more used to the idea, we started inventing cool new features until eventually they started being less like fixed rectangular blocks and more like actual windows with intricate graphics and mouse event handlers. Advanced miniwindows today can simulate resizing and dragging and highlighting text, even though technically they are still just blocks of pixels pretending to be windows.
+
+### Easily Make Your Own Advanced Miniwindows
+
+By taking advantage of a lot of pre-made magic invented for this package, it's significantly easier to make advanced miniwindows. Don't start from scratch like a rube. Instead, read the documentation for [[Easy DIY Miniwindows|Easy-DIY-Miniwindows]].

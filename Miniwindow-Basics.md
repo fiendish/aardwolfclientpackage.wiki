@@ -58,4 +58,4 @@ Miniwindows are not actually windows, though they can be made to behave like win
 
 ### Easily Make Your Own Advanced Miniwindows
 
-By taking advantage of a lot of pre-made magic invented for this package, it's significantly easier to make advanced miniwindows. Don't start from scratch like a rube. Instead, read the documentation for [[Easy DIY Miniwindows|Easy-DIY-Miniwindows]].
+By taking advantage of a lot of pre-made magic invented for this package, making advanced miniwindows no longer takes a huge amount of work. Don't start from scratch like a rube. Instead, read the documentation for [[Easy DIY Miniwindows|Easy-DIY-Miniwindows]].

@@ -79,11 +79,30 @@ my_window = ThemedTextWindow(
 
 In addition to all of the functions from ThemedBasicWindow, ThemedTextWindow also has:
 
-To add a text string with Aardwolf color codes embedded or to add runs of MUSHclient styles, call `my_window:add_text(string_or_styles)`. This also accepts multiple lines at once either by embedding "\n" in your text string or nesting multiple stylerun tables in an enclosing table. (There are demos of this below.)
+## To add text to a ThemedTextWindow, call
 
-To clear the text contents, call `my_window:clear()`.
+```Lua
+my_window:add_text(
+   string_or_styles,      -- string or table, required, text string with Aardwolf color codes or table of MUSHclient style tables
+   draw_after             -- boolean, optional (default is true), set to false to not immediately draw the new text in the window
+)
+```
 
-## To add clickable 3D buttons, call
+This also accepts multiple lines at once either by embedding "\n" in your text string or nesting multiple stylerun tables in an enclosing table. (There are demos of this below.)
+
+## If you set draw_after to false and later want to draw the additions, call
+
+```Lua
+   my_window:draw()
+```
+
+## To clear the text contents of a ThemedTextWindow, call 
+
+```Lua
+   my_window:clear()`
+```
+
+## To add clickable 3D buttons to easy miniwindows, call
 
 ```Lua
 my_window:add_3d_text_button(
@@ -97,7 +116,9 @@ my_window:add_3d_text_button(
    mouseup_callback,   -- function, optional (default is none), function to call when the pressed button is released
    font,               -- string, optional (default is my_win.title_font), which font to use
    x_padding,          -- integer, optional, how much space between the button text and the edge of the button
-   y_padding           -- integer, optional, how much space between the button text and the edge of the button
+   y_padding,          -- integer, optional, how much space between the button text and the edge of the button
+   width,              -- integer, optional, negates x_padding, manually set the button width
+   height              -- integer, optional, negates y_padding, manually set the button height
 )
 
 ```

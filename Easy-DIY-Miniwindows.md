@@ -52,7 +52,6 @@ To change Z-order (front/back placement) of my_window without using the right-cl
 ## To make a text miniwindow, call:
 
 ```Lua
-
 my_window = ThemedTextWindow(
    id,                    -- string, required, a unique identifier for this window
    default_left_position, -- integer, required, where to put it if the player hasn't moved it
@@ -90,16 +89,18 @@ my_window:add_text(
 
 This also accepts multiple lines at once either by embedding "\n" in your text string or nesting multiple stylerun tables in an enclosing table. (There are demos of this below.)
 
-## If you set draw_after to false and later want to draw the additions, call
-
-```Lua
-   my_window:draw()
-```
-
 ## To clear the text contents of a ThemedTextWindow, call 
 
 ```Lua
-   my_window:clear()`
+my_window:clear(
+   draw_after             -- boolean, optional (default is true), set to false to not immediately draw the new text in the window
+)
+```
+
+## If you set draw_after to false and later want to draw the additions, call
+
+```Lua
+my_window:draw()
 ```
 
 ## To add clickable 3D buttons to easy miniwindows, call

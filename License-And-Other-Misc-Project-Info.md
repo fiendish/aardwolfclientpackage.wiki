@@ -1,6 +1,6 @@
 MUSHclient, packaged in this project in binary form, is free software as defined by the Free Software Foundation.
 If you want to compile it yourself, source code and compilation instructions are available at https://github.com/nickgammon/mushclient
 
-MUSHclient uses several third party software libraries. Licenses for those libraries are included in the licenses directory.
+MUSHclient and the Aardwolf MUSHclient Package use several third party software libraries. Licenses for those libraries are included in the licenses directory.
 
-All plugin code included in this package is released here under the GPL version 3 (or higher) license.
+All other code included in this package is released under the GPL version 3 (or higher) license.

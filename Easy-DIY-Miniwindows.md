@@ -83,7 +83,7 @@ In addition to all of the functions from ThemedBasicWindow, ThemedTextWindow als
 ```Lua
 my_window:add_text(
    string_or_styles,      -- string or table, required, text string with Aardwolf color codes or table of MUSHclient style tables
-   draw_after             -- boolean, optional (default is true), set to false to not immediately draw the new text in the window
+   draw_after             -- boolean, optional (default is true), set to false to not immediately draw the new condition of the window
 )
 ```
 
@@ -93,7 +93,7 @@ This also accepts multiple lines at once either by embedding "\n" in your text s
 
 ```Lua
 my_window:clear(
-   draw_after             -- boolean, optional (default is true), set to false to not immediately draw the new text in the window
+   draw_after             -- boolean, optional (default is true), set to false to not immediately draw the new condition of the window
 )
 ```
 

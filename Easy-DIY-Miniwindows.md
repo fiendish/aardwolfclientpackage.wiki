@@ -4,7 +4,9 @@ The Aardwolf MUSHclient Package now includes special Lua code modules to bypass 
 
 First, your plugin must be written in Lua. If you don't like Lua, I'm sorry.
 
-Add `require "themed_miniwindows"` at the top of your plugin's script section.
+Prefer learning by example? Explore the [aard_ingame_help_window.xml](https://raw.githubusercontent.com/fiendish/aardwolfclientpackage/MUSHclient/MUSHclient/worlds/plugins/aard_ingame_help_window.xml) plugin.
+
+**Step 1:** Add `require "themed_miniwindows"` at the top of your plugin's script section.
 
 ## To make a basic miniwindow, call:
 

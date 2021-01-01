@@ -68,11 +68,11 @@ return {
 [[images/theme_fourpanel.png|alt=Screenshots of different color themes side-by-side]]
 </a>
 
-## The Easy Way The Themeify Your Miniwindows ##
+## The Easy Way To Make Themed Miniwindows ##
 
 Visit https://github.com/fiendish/aardwolfclientpackage/wiki/Easy-DIY-Miniwindows
 
-## The Harder Way To Themeify Your Miniwindows ##
+## The Harder Way To Make Themed Miniwindows or Themeify Existing Ones ##
 
 Making existing un-themed miniwindows work with the theme system requires following just a few steps and guidelines.
 

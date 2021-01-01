@@ -1,3 +1,5 @@
+# Note: This is still experimental. Elements may change or improve. Watch this space.
+
 The Aardwolf MUSHclient Package now includes special Lua code modules to bypass most or all of the horrible complexity of making miniwindows for your plugins.
 
 # Instructions
@@ -33,6 +35,17 @@ my_window = ThemedBasicWindow(
 Then draw whatever you want within the bounds of `my_window.bodyleft`, `my_window.bodytop`, `my_window.bodyright`, and `my_window.bodybottom` using the standard miniwindow drawing functions. There is no protection against you drawing on top of the window frame (titlebar, border, etc). You must protect yourself and stay within the lines. Get your magnifying glass out and make sure you don't accidentally draw over the edges.
 
 As a best practice, put all of your custom drawing code into one function. If your miniwindow is resizable, assign that function as `do_after_resizing` and `do_while_resizing` above. If your drawing is too slow for smooth resizing, make a smaller faster function and assign that as `do_while_resizing` instead.
+
+Normally changing color themes (see: [[Miniwindow-Color-Themes]]) restarts all plugins. This may not be desirable. To prevent your plugin from being restarted and instead just redraw your miniwindows when the player switches color themes, add this function to your plugin:
+
+```Lua
+function OnPluginThemeChange()
+   if WindowInfo(my_window_id, 1) ~= nil then
+      -- Miniwindow color themes are applied at their creation, so create
+      -- existing windows again here if the theme changes.
+   end
+end
+```
 
 Drawing to miniwindows does not automatically update the screen, so _after_ your custom drawing code is finished, you _may_ want to do `CallPlugin("abc1a0944ae4af7586ce88dc", "BufferedRepaint")`. This code will handle it for you during resizing, but not necessarily at other times.
 

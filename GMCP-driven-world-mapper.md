@@ -2,6 +2,10 @@
 
 A dynamically updated mapper that enables rapid navigation by storing room information in a SQLite database.
 
+### Do I need to be able to see the mapper for it to be useful?
+
+No. Searching and pathfinding assistance commands are useful even if you can't see the map.
+
 ### What does it look like?
 Probably something like this
 

@@ -67,7 +67,7 @@ Typing any of the listed commands in the index above will bring up the specific 
 
 
 ### Where am I on the mapper?
-Your current position is the room box in the middle with the bold outline in the color specified as "Our room" in the configuration menu.
+Your current position is the room box in the middle with the bold outline.
 
 ### Can I right click anywhere?
 You can right click on any of the rooms currently being displayed. This will bring up a small menu of room-related options.

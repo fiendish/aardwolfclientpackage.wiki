@@ -1,5 +1,5 @@
 ## It looks like MUSHclient is a Windows application. Is there a version for Mac or Linux?
-The state of computers today is that Windows has had market dominance for so long that a lot of very smart people have spent a lot of time making it so that Windows apps can be run on Mac (though only on Intel CPU Macs) and Linux operating systems. Two primary methods are explained below -- running through [[Wine|Mac-and-GNU-Linux#running-mushclient-in-wine]] and running inside a [[virtual machine|Mac-and-GNU-Linux#running-mushclient-in-a-virtual-machine]].
+The state of computers today is that Windows has had market dominance for so long that a lot of very smart people have spent a lot of time making it so that Windows apps can be run on Mac (though only on Intel CPU Macs) and Linux operating systems. Two primary methods are explained below -- running through Wine and running inside a virtual machine.
 
 I (Fiendish) run the Aardwolf MUSHclient Package on both Linux and Mac OS (Intel). So yes, it is indeed possible to run this on all three major platforms. And it's pretty easy with a few small caveats that will be explained.
 

@@ -38,6 +38,9 @@ Takes a string and converts embedded ansi color codes into Aardwolf "@" codes.
 ### `ColoursToANSI (text)`
 Takes a string and converts embedded Aardwolf "@" codes into ansi color codes.
 
+### `partition_boundaries (styles, separator_pattern)`
+Takes a table of styles and repartitions them at separator boundaries. For example, if the separator pattern is `"%s+"` for one or more spaces, the result would be `{{nonspace styles},{space styles},{nonspace styles},...}`
+
 ## Will this handle xterm 256 colors?
 Yes it will in all versions after [[r397|Version Numbering]].
 

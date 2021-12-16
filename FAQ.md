@@ -136,3 +136,7 @@ Semicolon is the default line-break character for MUSHclient. In order to send a
 `;;;;` becomes `;;`
 
 And so on.
+
+## Does the Aardwolf MUSHclient Package use Log4j?
+
+No, lol. JFC.

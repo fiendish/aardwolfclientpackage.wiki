@@ -137,10 +137,3 @@ Semicolon is the default line-break character for MUSHclient. In order to send a
 
 And so on.
 
-## Does the Aardwolf MUSHclient Package use Log4j?
-
-No, lol. JFC.
-
-## What's the command in MUSHclient to contact 4 levels deep of vendors to patch this fuckin java bullshit?
-
-IDK, but have you tried asking self how much you suck?

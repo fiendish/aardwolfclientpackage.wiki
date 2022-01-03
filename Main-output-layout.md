@@ -21,11 +21,11 @@ To get layout command help, type
 aard layout help
 ```
 
-## Where is the scroll bar?
+## What if I like the old external scroll bar?
 
-It's not attached to the text area anymore. Sorry. Look over at the very far right side of your MUSHclient window. Actually, that's exactly the same place it was before. This is just how MUSHclient's TextRectangle feature works. \*shrug\*
+You can right-click on the main output resizer to activate a toggle to show/hide the external scrollbar. This will not make the attached one go away, but the attached one will always be behind other miniwindows so you can just put miniwindows over it if you don't want to see it. 
 
-[[images/mushclientyeswindowscroll.png]]
+[[images/click_here_for_external_scrollbar.png]] [[images/external_scrollbar_menu.png]]
 
 ## So how do I move this output area around and resize it?
 

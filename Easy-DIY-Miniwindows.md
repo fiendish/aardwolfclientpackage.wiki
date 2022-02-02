@@ -417,10 +417,17 @@ styles = {                    -- begin multiple lines
    {                          -- begin line
       {                       -- begin style in line
          bold=false,
-         backcolour=0,
-         length=11,
+         backcolour=255,
+         length=5,
          textcolour=12632256,
-         text="1234567890"
+         text="12345"
+      },                      -- end style in line
+      {                       -- begin another style in same line
+         bold=false,
+         backcolour=37675,
+         length=5,
+         textcolour=12632256,
+         text="12345"
       }                       -- end style in line
    },{                        -- end line, begin new line
       {                       -- begin style in line

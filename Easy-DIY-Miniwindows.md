@@ -404,7 +404,7 @@ Added text doesn't have to be one line. You can include "\n" newlines too or use
 require "themed_miniwindows"
 my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, true)
 for i=1,100 do
-   my_window:add_text("@w1234567890\n@R0987654321")  -- \n means new line
+   my_window:add_text("@w1234567890\n@R09876@G54321")  -- \n means new line
 end
 ```
 
@@ -417,25 +417,25 @@ styles = {                    -- begin multiple lines
    {                          -- begin line
       {                       -- begin style in line
          bold=false,
-         backcolour=255,
+         backcolour=0,
          length=5,
          textcolour=12632256,
-         text="12345"
+         text="1234567890"
       },                      -- end style in line
-      {                       -- begin another style in same line
-         bold=false,
-         backcolour=37675,
-         length=5,
-         textcolour=12632256,
-         text="12345"
-      }                       -- end style in line
    },{                        -- end line, begin new line
       {                       -- begin style in line
          bold=true,
          backcolour=0,
          length=10,
          textcolour=255,
-         text="0987654321"
+         text="09876"
+      },                      -- end style in line
+      {                       -- begin another style in same line
+         bold=true,
+         backcolour=0,
+         length=10,
+         textcolour=65280,
+         text="54321"
       }                       -- end style in line
    }                          -- end line
 }                             -- end multiple lines

@@ -244,6 +244,8 @@ my_window:fit_contents(
 
 # Examples
 
+## Basic Window Example
+
 ```Lua
 require "themed_miniwindows"
 my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "center", true, 1)
@@ -252,6 +254,8 @@ my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "center
 [[images/basic_center_true_1.png|alt=Screenshot of miniwindow demo]]
 
 ---
+
+## Multiline Title With Colors Example
 
 You can have colorized window titles with multiple lines (use $C to set color back to the theme default).
 
@@ -265,6 +269,8 @@ my_window = ThemedBasicWindow(
 [[images/basic_center_true_1_multiline.png|alt=Screenshot of miniwindow demo]]
 
 ---
+
+## Title From Styles Table Example
 
 Titles can also be one or more lines of styles.
 
@@ -296,6 +302,8 @@ my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, title_styles, "c
 
 ---
 
+## Resizer Style and Title Alignment
+
 Alternate resizer style and title aligned to the left.
 
 ```Lua
@@ -308,6 +316,8 @@ This is just a demo. Don't actually use resizer type 2 without a scrollbar. It's
 [[images/basic_left_false_2.png|alt=Screenshot of miniwindow demo]]
 
 ---
+
+## Basic Drawing Example
 
 You can draw whatever you want on the window as long as you follow a few rules like staying within the body boundaries. Because this window is resizable, we're going to put all of our drawing code into a special drawing function that will get run during and immediately after resizing.
 
@@ -340,6 +350,8 @@ my_window:dress_window()
 
 ---
 
+## Clickable Buttons Example
+
 Need clickable 3D buttons? There's a special function for adding them. This window isn't resizable so here we don't need to use a special drawing function.
 
 ```Lua
@@ -370,6 +382,8 @@ Clicking the button prints:
 
 ---
 
+## Text Capturing Example
+
 If all you want is to simply capture text, ThemedTextWindow is a specialized window just for that.
 
 ```Lua
@@ -384,6 +398,8 @@ end
 
 ---
 
+## Scrollable Text Example
+
 To make the text scrollable, activate scrolling.
 
 ```Lua
@@ -397,6 +413,8 @@ end
 [[images/text_center_false_true_true.png|alt=Screenshot of miniwindow demo]]
 
 ---
+
+## Multiline Text Example
 
 Added text doesn't have to be one line. You can include "\n" newlines too or use a sequence of lines of styles instead.
 

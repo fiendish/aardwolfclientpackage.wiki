@@ -28,7 +28,8 @@ my_window = ThemedBasicWindow(
    do_on_delete,          -- function, optional (default is nil), cleanup function to call when closed/deleted
    title_font_name,       -- string, optional (default is Dina), override the default font name
    title_font_size,       -- integer, optional (default is 10), override the default font size
-   defer_showing          -- boolean, optional (default is false), true will prevent the window from appearing until you call :show() on it
+   defer_showing,         -- boolean, optional (default is false), true will prevent the window from appearing until you call :show() on it
+   body_is_transparent    -- boolean, optional (default is false), if true, pixels the same color as Theme.PRIMARY_BODY will be transparent
 )
 ```
 
@@ -163,7 +164,8 @@ my_window = ThemedTextWindow(
    text_font_size,        -- integer, optional (default is 10), override the body text font size
    text_max_lines,        -- integer, optional (default is 1000), maximum number of text lines to keep
    text_padding,          -- integer, optional (default is 5 pixels), space between text and miniwindow frame
-   defer_showing          -- boolean, optional (default is false), true will prevent the window from appearing until you call :show() on it
+   defer_showing,         -- boolean, optional (default is false), true will prevent the window from appearing until you call :show() on it
+   body_is_transparent    -- boolean, optional (default is false), if true, pixels the same color as Theme.PRIMARY_BODY will be transparent
 )
 ```
 

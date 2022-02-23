@@ -338,7 +338,7 @@ my_window = ThemedBasicWindow(
    "testwindow", 100, 100, 200, 150, "Hello", "center", true, 1, my_draw, my_draw
 )
 
--- Draw our stuff.
+-- Draw our stuff manually the first time.
 my_draw()
 
 -- While the resize routine re-dresses the window after calling my_draw automatically,

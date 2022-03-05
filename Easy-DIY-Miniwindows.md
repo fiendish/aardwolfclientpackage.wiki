@@ -120,7 +120,7 @@ or
 my_window:send_to_back()
 ```
 
-## To add clickable 3D buttons to easy miniwindows, call
+## To add clickable buttons to easy miniwindows, call
 
 ```Lua
 my_window:add_button(

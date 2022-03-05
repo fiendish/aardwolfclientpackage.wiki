@@ -123,7 +123,7 @@ my_window:send_to_back()
 ## To add clickable 3D buttons to easy miniwindows, call
 
 ```Lua
-my_window:add_3d_text_button(
+my_window:add_button(
    id,                 -- string, required, a unique identifier for this button
    left,               -- integer, optional (default is my_window.bodyleft), where to put it in the window
    top,                -- integer, optional (default is my_window.bodytop), where to put it in the window
@@ -136,7 +136,8 @@ my_window:add_3d_text_button(
    x_padding,          -- integer, optional, how much space between the button text and the edge of the button
    y_padding,          -- integer, optional, how much space between the button text and the edge of the button
    width,              -- integer, optional, negates x_padding, manually set the button width
-   height              -- integer, optional, negates y_padding, manually set the button height
+   height,             -- integer, optional, negates y_padding, manually set the button height
+   style               -- string, optionally one of Theme.STYLE_3D, Theme.STYLE_FLAT, Theme.STYLE_TRANSPARENT (default is flat), chooses the style of button (body_is_transparent must be set on the window for the transparent style to work)
 )
 ```
 
@@ -359,7 +360,7 @@ Need clickable 3D buttons? There's a special function for adding them. This wind
 ```Lua
 require "themed_miniwindows"
 my_window = ThemedBasicWindow("testwindow", 100, 100, 200, 150, "Hello", "center", true)
-my_window:add_3d_text_button(
+my_window:add_button(
    "testbutton",
    my_window.bodyleft + 20,
    my_window.bodytop + 20,
@@ -370,7 +371,10 @@ my_window:add_3d_text_button(
    function(flags, button_id) print("RELEASED", button_id) end,
    nil,
    5,
-   5
+   5,
+   nil,
+   nil,
+   Theme.STYLE_3D
 )
 ```
 

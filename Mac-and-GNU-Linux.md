@@ -10,7 +10,7 @@ No.
 
 Maybe, but maybe only for Chromebooks with x86 CPUs, not ones with ARM CPUs. You'll have to do your own research for this one.
 
-## Running MUSHclient in Wine
+## Running MUSHclient in Wine on Mac or Linux
 
 ### What is Wine?
 

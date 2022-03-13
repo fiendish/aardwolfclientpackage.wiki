@@ -6,8 +6,14 @@ Yes, I (Fiendish) personally do this. Two primary methods are explained below --
 
 No.
 
+## ChromeOS?
+
+Maybe, but maybe only for Chromebooks with x86 CPUs, not ones with ARM CPUs. You'll have to do your own research for this one.
+
 ## Running MUSHclient in Wine
+
 ### What is Wine?
+
 [WineHQ](http://www.winehq.org) describes it in the following basic way: "Wine lets you run Windows software on other operating systems. With Wine, you can install and run these applications just like you would in Windows."
 
 One of the major benefits of using Wine is that you do not need to install Windows.
@@ -34,6 +40,7 @@ If you're running a GNU/Linux distribution, visit https://wiki.winehq.org/Downlo
 Unlike Wine, where you do not need to actually install Windows to use Windows software, setting up a virtual machine means essentially creating a whole virtual computer running a second operating system that runs inside of your main operating system. Popular virtual machine software for the Mac includes [VirtualBox](http://www.virtualbox.org/), [VMware Fusion](http://www.vmware.com/products/fusion/overview.html), [Parallels Desktop](http://www.parallels.com/products/desktop/). Of those three, [VirtualBox](http://www.virtualbox.org/) has the significant benefit that it is [free/open source software](https://secure.wikimedia.org/wikipedia/en/wiki/Free_software) and doesn't cost anything.
 
 ### How do I install a virtual machine?
+
 Requirements:
  * A Mac or GNU/Linux PC with an x86 CPU from the last few decades.
 

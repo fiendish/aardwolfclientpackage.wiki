@@ -21,7 +21,7 @@ One of the major benefits of using Wine is that you do not need to install Windo
 ### How do I install Wine?
 
 Requirements:
- * A Mac or GNU/Linux PC with an x86 or ARM CPU from the last few decades (Macs from before 2007 cannot use Wine).
+ * A Mac or Linux PC with an x86 or Apple Silicon CPU from the last few decades (Macs from before 2007 cannot use Wine).
 
 If you have macOS 10.8-10.14 visit https://dl.winehq.org/wine-builds/macosx/download.html (I prefer the "Staging" version)
 

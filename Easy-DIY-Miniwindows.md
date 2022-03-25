@@ -123,7 +123,7 @@ my_window:send_to_back()
 ## To add clickable buttons to easy miniwindows, call
 
 ```Lua
-my_window:add_button(
+right, bottom = my_window:add_button(
    id,                 -- string, required, a unique identifier for this button
    left,               -- integer, optional (default is my_window.bodyleft), where to put it in the window
    top,                -- integer, optional (default is my_window.bodytop), where to put it in the window
@@ -140,6 +140,7 @@ my_window:add_button(
    style               -- string, optionally one of Theme.STYLE_3D, Theme.STYLE_FLAT, Theme.STYLE_TRANSPARENT (default is flat), chooses the style of button (body_is_transparent must be set on the window for the transparent style to work)
 )
 ```
+(`right` and `bottom` are the bottom-right corner of the created button so you know how big the button is if you let it automatically set its own size from your text)
 
 ## To make a text miniwindow, call:
 

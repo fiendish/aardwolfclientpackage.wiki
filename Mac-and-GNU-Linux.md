@@ -23,15 +23,15 @@ One of the major benefits of using Wine is that you do not need to install Windo
 Requirements:
  * A Mac or Linux PC with an x86 or Apple Silicon CPU from the last few decades (Macs from before 2007 cannot use Wine).
 
-If you have macOS 10.8-10.14 visit https://dl.winehq.org/wine-builds/macosx/download.html (I prefer the "Staging" version)
+If you have **macOS 10.8-10.14** visit https://dl.winehq.org/wine-builds/macosx/download.html (I prefer the "Staging" version)
 
-If you have macOS 10.15 or later:
+If you have **macOS 10.15 or later**:
 * **(my preferred way)** install it with homebrew (https://brew.sh) with the command `brew install --cask --no-quarantine gcenx/wine/wine-crossover` (from https://github.com/Gcenx/homebrew-wine) (free).
 * or visit https://www.playonmac.com/en/ (free)
 * or visit https://www.codeweavers.com/products/crossover-mac (commercial)
 
 
-If you're running a GNU/Linux distribution, visit https://wiki.winehq.org/Download (I prefer the "Staging" version)
+If you're running a **GNU/Linux, BSD, or other Unix-like** distribution, visit https://wiki.winehq.org/Download (I prefer the "Staging" version)
 
 ## Running MUSHclient in a virtual machine
 

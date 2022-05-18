@@ -4,7 +4,7 @@ Project Details
 * [[Installing and Upgrading]]
 * [[Version Numbering]]
 * [[Who makes this?]]
-* [[Mac and GNU/Linux]]
+* [[Mac and *nix]]
 * [[License And Other Misc Project Info]]
 
 Guide/FAQs

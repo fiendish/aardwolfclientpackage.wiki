@@ -20,7 +20,7 @@ It will match on
 
 Because zMUD's standard pattern format is sloppy and begins and ends with implicit `"*"`.
 
-MUSHclient works differently. MUSHclient's standard pattern format treats your pattern as if it begins with `"^"` and ends with `"$"`. There is no implicit allowance for extra garbage outside of the pattern. In MUSHclient if you want to catch
+MUSHclient works differently. MUSHclient's standard pattern format treats has no implicit allowance for extra garbage outside of the pattern. In MUSHclient if you want to catch
 
     HELLO This is a pattern FROM THE FUTURE
 
@@ -32,7 +32,7 @@ Then you would need to make your pattern something like
 
     *This is a pattern*
 
-Or switch to using [regular expressions](http://mushclient.com/scripts/doc.php?general=regexp), which are much more expressive (but are trickier to get right).
+Or switch to using [regular expressions](http://mushclient.com/scripts/doc.php?general=regexp), which are much more expressive.
 
 ## How do I make multi-state triggers?
 

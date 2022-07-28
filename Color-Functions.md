@@ -33,8 +33,8 @@ Returns a string representing just the bare text from a style table.
 ### `canonicalize_colours (text)`
 Convert all color codes to 3 digit "@x" codes
 
-### `stylesToANSI (styles)`
-Converts a series of style runs to a string with embedded ansi codes.
+### `stylesToANSI (styles, dollarC_resets)`
+Converts a series of style runs to a string with embedded ansi codes. Set `dollarC_resets` to `true` if you want "$C" in the text of a style to set the color to the previous color code.
 
 ### `AnsiToColours (ansi)`
 Takes a string and converts embedded ansi color codes into Aardwolf "@" codes.

@@ -3,9 +3,13 @@
 This file is not a plugin. It is a lua snippet file that provides functions for handling Aardwolf color codes to any plugin that wants to use them.
 
 ## How do I use this in a plugin?
-Put this line somewhere in the main script body of your plugin:
+Either call this first:
 ```lua
 dofile (GetInfo(60) .. "aardwolf_colors.lua")
+```
+or this (which is simpler but slightly less good in a few obscure scenarios):
+```lua
+require "aardwolf_colors.lua"
 ```
 Then use the provided functions as if they were part of your plugin.
 

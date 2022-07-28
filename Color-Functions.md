@@ -5,7 +5,7 @@ This file is not a plugin. It is a lua snippet file that provides functions for 
 ## How do I use this in a plugin?
 Either call this first:
 ```lua
-dofile (GetInfo(60) .. "aardwolf_colors.lua")
+dofile(GetInfo(60) .. "aardwolf_colors.lua")
 ```
 or this (which is simpler but slightly less good in a few obscure scenarios):
 ```lua

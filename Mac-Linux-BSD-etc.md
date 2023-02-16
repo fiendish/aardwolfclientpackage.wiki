@@ -27,7 +27,7 @@ If you have **macOS 10.8-10.14** visit https://dl.winehq.org/wine-builds/macosx/
 
 If you have **macOS 10.15 or later**:
 * **(my preferred way)** install it with homebrew (https://brew.sh) with the command `brew install --cask --no-quarantine gcenx/wine/wine-crossover` (from https://github.com/Gcenx/homebrew-wine) (free).
-* or visit https://www.playonmac.com/en/ (free)
+* or visit https://www.portingkit.com/ (also free)
 * or visit https://www.codeweavers.com/products/crossover-mac (commercial)
 
 

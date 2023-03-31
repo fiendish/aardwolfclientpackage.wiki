@@ -1,0 +1,5 @@
+![change_server_1](https://user-images.githubusercontent.com/201996/229217805-38cd9e49-7e0f-47e2-a706-c8e3b39e6d91.png)
+![change_server_2](https://user-images.githubusercontent.com/201996/229217808-9df5dabf-ffb0-484c-992e-f8e110f2f775.png)
+![change_server_3](https://user-images.githubusercontent.com/201996/229217810-b3be989f-1376-48db-a4b7-248c04a00775.png)
+![change_server_4](https://user-images.githubusercontent.com/201996/229217811-f3cd0c8b-cfa4-400f-85a9-6513f2f23ffa.png)
+![change_server_5](https://user-images.githubusercontent.com/201996/229217812-bc2a7d63-8f95-4bd4-9a35-b697ea366363.png)

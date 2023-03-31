@@ -2,19 +2,19 @@ You can change which server address your MUSHclient connects to. This is useful 
 
 First, either press Alt+1 or go to the "Game" menu and choose "Configure" and then "MUD Name/IP address...".
 
-![change_server_1](https://user-images.githubusercontent.com/201996/229217805-38cd9e49-7e0f-47e2-a706-c8e3b39e6d91.png)
+![Opening the address configuration screen](https://user-images.githubusercontent.com/201996/229217805-38cd9e49-7e0f-47e2-a706-c8e3b39e6d91.png)
 
 A configuration window will appear with a section containing the MUD address and port number.
 
-![change_server_2](https://user-images.githubusercontent.com/201996/229217808-9df5dabf-ffb0-484c-992e-f8e110f2f775.png)
+![Finding the address and port number](https://user-images.githubusercontent.com/201996/229217808-9df5dabf-ffb0-484c-992e-f8e110f2f775.png)
 
 In these images I am changing the address from `aardmud.org` to `build.aardmud.org` and the port from `23` to `6555`.
 Once you've edited the address and/or port as desired, press the return or enter on your keyboard or click the OK button on the configuration screen to save your change.
 
-![change_server_3](https://user-images.githubusercontent.com/201996/229217810-b3be989f-1376-48db-a4b7-248c04a00775.png)
+![Saving your changes](https://user-images.githubusercontent.com/201996/229217810-b3be989f-1376-48db-a4b7-248c04a00775.png)
 
 Then disconnect and reconnect to connect to the new address. One way to do this is by going to the "Connection" menu and choosing "Disconnect" and then going back and choosing "Connect". Depending on your system configuration, you may also be able to press Shift+Control+K and then Control+K.
 
-![change_server_4](https://user-images.githubusercontent.com/201996/229217811-f3cd0c8b-cfa4-400f-85a9-6513f2f23ffa.png)
+![Disconnecting](https://user-images.githubusercontent.com/201996/229217811-f3cd0c8b-cfa4-400f-85a9-6513f2f23ffa.png)
 
-![change_server_5](https://user-images.githubusercontent.com/201996/229217812-bc2a7d63-8f95-4bd4-9a35-b697ea366363.png)
+![Connecting](https://user-images.githubusercontent.com/201996/229217812-bc2a7d63-8f95-4bd4-9a35-b697ea366363.png)

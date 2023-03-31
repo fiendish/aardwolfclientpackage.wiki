@@ -1,5 +1,7 @@
 You can change which server address your MUSHclient connects to. This is useful for connecting to Aardwolf's testing and building environment (also called the test port).
 
+NOTE: If you want to be connected to multiple servers at the same time, the simplest option is to first clone your MUSHclient folder and then make the following changes in only one of them.
+
 First, either press Alt+1 or go to the "Game" menu and choose "Configure" and then "MUD Name/IP address...".
 
 ![Opening the address configuration screen](https://user-images.githubusercontent.com/201996/229217805-38cd9e49-7e0f-47e2-a706-c8e3b39e6d91.png)

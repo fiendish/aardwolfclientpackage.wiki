@@ -10,8 +10,7 @@ A configuration window will appear with a section containing the MUD address and
 
 ![Finding the address and port number](https://user-images.githubusercontent.com/201996/229217808-9df5dabf-ffb0-484c-992e-f8e110f2f775.png)
 
-In these images I am changing the address from `aardmud.org` to `build.aardmud.org` and the port from `23` to `6555`.
-Once you've edited the address and/or port as desired, press the return or enter on your keyboard or click the OK button on the configuration screen to save your change.
+In these images I am switching from the main game server to the test/build server by changing the address from `aardmud.org` to `build.aardmud.org` and the port from `23` to `6555`. Once you've edited the address and/or port as desired, press the return or enter on your keyboard or click the OK button on the configuration screen to save your change.
 
 ![Saving your changes](https://user-images.githubusercontent.com/201996/229217810-b3be989f-1376-48db-a4b7-248c04a00775.png)
 

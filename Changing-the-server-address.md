@@ -1,3 +1,5 @@
+**For a short time only, we have a temporary copy of Aardwolf set up to test moving to our new server at address mud3.aardmud.org port 23. Please help us out by using these instructions to connect there.**
+
 You can change which server address your MUSHclient connects to. This is useful for connecting to Aardwolf's testing and building environment (also called the test port).
 
 NOTE: If you want to be connected to multiple servers at the same time, the simplest option is to first clone your MUSHclient folder and then make the following changes in only one of them.

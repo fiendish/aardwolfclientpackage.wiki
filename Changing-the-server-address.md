@@ -1,4 +1,8 @@
-**For a short time only, we have a temporary copy of Aardwolf set up to test moving to our new server at address `mud3.aardmud.org` port `23` (or `4000` if your network requires it). Please help us out by using these instructions to connect there.**
+### Announcement: Aardwolf is moving to a new server. Please help test it.
+
+For a short time only, we have a temporary copy of Aardwolf set up to test moving to our new server at address `mud3.aardmud.org` port `23` (or `4000` if your network requires it). Please help us out by using the following instructions to connect there. Note #1426 on the Announce board has more information.
+
+***
 
 You can change which server address your MUSHclient connects to. This is useful for connecting to Aardwolf's testing and building environment (also called the test port).
 

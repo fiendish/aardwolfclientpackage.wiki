@@ -18,6 +18,7 @@ Guide/FAQs
 * [[Converting Scripts]]
 * [[GMCP-only Channels]]
 * [[Miniwindow Basics]]
+* [[Changing the server address]]
 
 Featured Components
 * [[ASCII automap]]

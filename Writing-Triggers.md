@@ -1,12 +1,12 @@
 Scripting is a complicated subject that has been addressed by documentation for MUSHclient itself. See the following pages for some help on writing triggers:
 
-  * [MUSHclient documentation: triggers](http://www.mushclient.com/scripts/doc.php?general=triggers)
-  * [Introduction to scripting](http://www.mushclient.com/forum/?id=6030)
-  * [Making a simple trigger](http://www.mushclient.com/forum/?id=8086)
-  * [Making a script to count mobs killed](http://www.mushclient.com/forum/?id=8411)
-  * [Video showing how to make a trigger](http://www.mushclient.com/forum/?id=9626)
-  * [Scripting function list](http://www.mushclient.com/scripts/doc.php?general=function_list)
-  * [Complete online documentation for MUSHclient](http://www.mushclient.com/scripts/doc.php)
+  * [MUSHclient documentation: triggers](https://www.mushclient.com/scripts/doc.php?general=triggers)
+  * [Introduction to scripting](https://www.mushclient.com/forum/?id=6030)
+  * [Making a simple trigger](https://www.mushclient.com/forum/?id=8086)
+  * [Making a script to count mobs killed](https://www.mushclient.com/forum/?id=8411)
+  * [Video showing how to make a trigger](https://www.mushclient.com/forum/?id=9626)
+  * [Scripting function list](https://www.mushclient.com/scripts/doc.php?general=function_list)
+  * [Complete online documentation for MUSHclient](https://www.mushclient.com/scripts/doc.php)
 
 ## I tried making a trigger but it isn't firing. What did I do wrong?
 
@@ -32,13 +32,13 @@ Then you would need to make your pattern something like
 
     *This is a pattern*
 
-Or switch to using [regular expressions](http://mushclient.com/scripts/doc.php?general=regexp), which are much more expressive.
+Or switch to using [regular expressions](https://mushclient.com/scripts/doc.php?general=regexp), which are much more expressive.
 
 ## How do I make multi-state triggers?
 
 See this forum post explaining how to translate the zMUD/CMUD multi-state trigger concept into MUSHclient triggers:
 
-<http://www.mushclient.com/forum/bbshowpost.php?bbsubject_id=10338>
+<https://www.mushclient.com/forum/bbshowpost.php?bbsubject_id=10338>
 
 ## zMUD lets me add triggers from the input bar. How do I do that in MUSHclient?
 

@@ -20,7 +20,7 @@ It will match on
 
 Because zMUD's standard pattern format is sloppy and begins and ends with implicit `"*"`.
 
-MUSHclient works differently. MUSHclient's standard pattern format treats has no implicit allowance for extra garbage outside of the pattern. In MUSHclient if you want to catch
+MUSHclient works differently. MUSHclient's standard pattern format has no implicit allowance for extra garbage outside of the pattern. In MUSHclient if you want to catch
 
     HELLO This is a pattern FROM THE FUTURE
 

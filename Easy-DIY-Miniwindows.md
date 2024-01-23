@@ -64,6 +64,12 @@ This does not remove any custom hotspots you might have added yourself.
 my_window:dress_window()
 ```
 
+## Or to change the window's title, call dress_window with the new title information
+
+```Lua
+my_window:dress_window(new_title)
+```
+
 ## To delete my_window, call 
 
 ```Lua

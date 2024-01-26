@@ -10,7 +10,7 @@ If you are using the world file included in recent versions of the Aardwolf MUSH
 
 ## How do I check to see if I have these aliases already?
 
-You can check by going to the Aliases configuration screen by pressing Shift+Ctrl+9 or by going to Game->Configure->Aliases... as shown here:
+You can check by going to the Aliases configuration screen by pressing Shift+Ctrl+9 or by going to Game→Configure→Aliases... as shown here:
 
 [[images/gamemenu.png]]
 

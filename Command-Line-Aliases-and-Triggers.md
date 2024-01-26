@@ -4,15 +4,7 @@ MUSHclient does not by default have a mechanism for creating aliases and trigger
 
 But the fact remains that sometimes a player wants to be able to set up simple aliases and triggers quickly and easily without dealing with the rather complicated interface and without having to write a full plugin.
 
-It is possible to add this functionality to MUSHclient by adding two aliases (described down below):
-
-    #alias {*} {*}
-
-for adding new simple aliases, and
-
-    #trigger {*} {*}
-
-for adding new simple triggers.
+It is possible to add this functionality to MUSHclient by adding two aliases (described down below) for adding new simple aliases and triggers.
 
 If you are using the world file included in recent versions of the Aardwolf MUSHclient Package, then you may already have these aliases. 
 
@@ -29,58 +21,56 @@ The process for adding these is as follows:
 1. Select all of the text in the box below and copy it. Typically this is done either with Ctrl+C or by right-clicking on the selected text and choosing "Copy".
 ```
 <aliases>
-  <alias
-   match="#alias {*} {*}"
-   enabled="y"
-   group="special_convenience_aliases"
-   send_to="12"
-   ignore_case="y"
-   sequence="100"
-  >
-  <send>require "addxml"  -- addxml extension
-
--- add the alias
+<alias
+  match="^#alias +{(.*?)} +{(.*?)}( +{(.*?)})?$"
+  enabled="y"
+  group="special_convenience_aliases"
+  regexp="y"
+  send_to="12"
+  ignore_case="y"
+  sequence="100"
+>
+<send>require "addxml"
 
 addxml.alias {
-  name = "command_line_alias_" .. string.gsub(Base64Encode("%1"), "=", ""), 
+  name = "command_line_alias_"..string.gsub(Base64Encode("%1"), "=", ""),
   match = "%1",
   send = "%2",
   sequence = 100,
   enabled = true,
   send_to = 10,
-  group = "command_line_aliases"
-             }
+  group = "%4"
+}
 
-ColourNote ("white", "green", "Added alias to match on '%1', sending '%2'")
-  </send>
-  </alias>
-  <alias
-   match="#trigger {*} {*}"
-   enabled="y"
-   group="special_convenience_aliases"
-   send_to="12"
-   ignore_case="y"
-   sequence="100"
-  >
-  <send>require "addxml"  -- addxml extension
+ColourNote("white", "green", "Added alias "..(("%4" ~= "") and "to group '%4' " or "").."to match on '%1' and send '%2'")
+</send>
+</alias>
 
--- add the trigger 
+<alias
+  match="^#trigger +{(.*?)} +{(.*?)}( +{(.*?)})?$"
+  enabled="y"
+  group="special_convenience_aliases"
+  regexp="y"
+  send_to="12"
+  ignore_case="y"
+  sequence="100"
+>
+<send>require "addxml"
 
 addxml.trigger {
-  name = "command_line_trigger_" .. string.gsub(Base64Encode("%1"), "=", ""), 
+  name = "command_line_trigger_"..string.gsub(Base64Encode("%1"), "=", ""),
   match = "%1", 
   send = "%2",
   sequence = 100,
   enabled = true,
   send_to = 10,
-  group = "command_line_triggers"
-               }
+  group = "%4"
+}
 
-ColourNote ("white", "green", "Added trigger to match on '%1', sending '%2'")
-  </send>
-  </alias>
+ColourNote("white", "green", "Added trigger "..(("%4" ~= "") and "to group '%4' " or "").."to match on '%1' and send '%2'")
+</send>
+</alias>
 </aliases>
-
 ```
 
 
@@ -129,3 +119,11 @@ If you want to perform multiple commands with a single alias, you need to use  t
 
 
 For the reason why, [[read about semicolons in MUSHclient here|FAQ#how-do-i-send-a-literal-semicolon?]].
+
+## Grouping
+
+After snapshot r2282, both #trigger and #alias have optional third arguments for group names as in:
+
+    #alias {h *} {cast 'heal' %1} {spells}
+
+Assigning them to groups allows you to enable/disable many at once by category.

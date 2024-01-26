@@ -122,8 +122,8 @@ For the reason why, [[read about semicolons in MUSHclient here|FAQ#how-do-i-send
 
 ## Grouping
 
-After snapshot r2282, both #trigger and #alias have optional third arguments for group names as in:
+In brand new installs (but not updates) after snapshot r2282, both #trigger and #alias have optional third arguments for group names as in:
 
     #alias {h *} {cast 'heal' %1} {spells}
 
-Assigning them to groups allows you to enable/disable many at once by category.
+Assigning them to groups allows you to enable/disable many at once by category. If you don't have the updated version, replace your aliases with the versions above.

@@ -111,9 +111,9 @@ which would result in sending:
     cast 'heal' self
 
 
-## Multiple commands in one alias
+## Multiple commands
 
-If you want to perform multiple commands with a single alias, you need to use  two semicolons (;;) to separate the commands as in:
+If you want to perform multiple commands, you need to use  two semicolons (;;) to separate the commands as in:
 
     #alias {h *} {cast 'heal' %1;;say I just healed %1!}
 

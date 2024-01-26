@@ -75,7 +75,7 @@ ColourNote("white", "green", "Added trigger "..(("%4" ~= "") and "to group '%4' 
 
 
 
-2. Go back to MUSHclient and bring up the Aliases configuration screen by pressing Shift+Ctrl+9 or by going to Game->Configure->Aliases... as shown above.
+2. Go back to MUSHclient and bring up the Aliases configuration screen by pressing Shift+Ctrl+9 or by going to Game→Configure→Aliases... as shown above.
 
 3. On the Aliases configuration screen, find the Paste button and click it:
 

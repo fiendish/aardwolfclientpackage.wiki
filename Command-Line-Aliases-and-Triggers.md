@@ -120,7 +120,7 @@ If you want to perform multiple commands, you need to use  two semicolons (;;) t
 
 For the reason why, [[read about semicolons in MUSHclient here|FAQ#how-do-i-send-a-literal-semicolon?]].
 
-## Grouping
+## Groups
 
 In brand new installs (but not updates) after snapshot r2282, both #trigger and #alias have optional third arguments for group names as in:
 

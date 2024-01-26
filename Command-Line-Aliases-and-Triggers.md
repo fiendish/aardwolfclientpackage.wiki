@@ -126,4 +126,4 @@ In brand new installs (but not updates) after snapshot r2282, both #trigger and 
 
     #alias {h *} {cast 'heal' %1} {spells}
 
-Assigning them to groups allows you to enable/disable many at once by category. If you don't have the updated version, replace your aliases with the versions above.
+Assigning them to groups allows you to enable/disable many at once by category. If you don't have the updated aliases, replace your aliases with the versions above.

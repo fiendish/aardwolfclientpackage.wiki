@@ -184,9 +184,25 @@ In addition to all of the functions from ThemedBasicWindow, ThemedTextWindow als
 ```Lua
 my_window:add_text(
    string_or_styles,      -- string or table, required, text string with Aardwolf color codes or table of MUSHclient style tables
-   draw_after             -- boolean, optional (default is true), set to false to not immediately draw the new condition of the window
+   draw_after,            -- boolean, optional (default is true), set to false to not immediately draw the new condition of the window
+   links,                 -- table, optional, set as shown below to add clickable links within the line text
 )
 ```
+
+Links structure:
+```Lua
+{
+   {
+       label=<tooltip text to show>,
+       start=<index on line where link begins>,
+       stop=<index on line where link ends>,
+       text=<script text to perform>,
+   },
+   ...
+}
+```
+
+See example of use down below.
 
 This also accepts multiple lines at once either by embedding "\n" in your text string or nesting multiple stylerun tables in an enclosing table. (There are demos of this below.)
 
@@ -424,6 +440,25 @@ end
 ```
 
 [[images/text_center_false_true_true.png|alt=Screenshot of miniwindow demo]]
+
+---
+
+## Links In Text Example
+
+```Lua
+require "themed_miniwindows"
+my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, false)
+my_window:add_text(
+   "test test test",
+   true,
+   {
+      {label="First", start=1, stop=4, text="a='look';Execute(a)"},
+      {label="Second", start=6, stop=9, text="a='scan';Execute(a)"}
+   }
+)
+```
+
+[[images/text_link.png|alt=Screenshot of miniwindow demo]]
 
 ---
 

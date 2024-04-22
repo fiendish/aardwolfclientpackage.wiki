@@ -26,7 +26,11 @@ Requirements:
 If you have **macOS 10.8-10.14** visit https://dl.winehq.org/wine-builds/macosx/download.html (I prefer the "Staging" version)
 
 If you have **macOS 10.15 or later**:
-* **(my preferred way)** install it with homebrew (https://brew.sh) with the command `brew install --cask --no-quarantine gcenx/wine/wine-crossover` (from https://github.com/Gcenx/homebrew-wine) (free).
+* **(my preferred way)** install https://github.com/Gcenx/macOS_Wine_builds with homebrew (https://brew.sh) (free) with the commands 
+  ```
+  brew tap homebrew/cask-versions
+  brew install --cask --no-quarantine wine-staging
+  ```
 * or visit https://www.portingkit.com/ (also free)
 * or visit https://www.codeweavers.com/products/crossover-mac (commercial)
 

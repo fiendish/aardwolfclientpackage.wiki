@@ -24,7 +24,7 @@ Requirements:
  * A Mac or Linux PC with an x86 or Apple Silicon CPU from the last few decades (Macs from before 2007 cannot use Wine).
 
 If you have **macOS 10.15 or later (YES, THIS WORKS ON APPLE SILICON MACS)**:
-* **(my preferred way)** install https://github.com/Gcenx/macOS_Wine_builds with homebrew (https://brew.sh) (free) with the commands 
+* **(my preferred way)** install with homebrew (https://brew.sh) (free) with the command 
   ```
   brew install --cask --no-quarantine wine@devel
   ```

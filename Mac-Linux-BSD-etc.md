@@ -26,7 +26,6 @@ Requirements:
 If you have **macOS 10.15 or later (YES, THIS WORKS ON APPLE SILICON MACS)**:
 * **(my preferred way)** install https://github.com/Gcenx/macOS_Wine_builds with homebrew (https://brew.sh) (free) with the commands 
   ```
-  brew tap homebrew/cask --force
   brew install --cask --no-quarantine wine@devel
   ```
 * or visit https://www.portingkit.com/ (also free)

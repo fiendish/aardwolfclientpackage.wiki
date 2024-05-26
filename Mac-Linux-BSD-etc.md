@@ -27,7 +27,7 @@ If you have **macOS 10.15 or later (YES, THIS WORKS ON APPLE SILICON MACS)**:
 * **(my preferred way)** install https://github.com/Gcenx/macOS_Wine_builds with homebrew (https://brew.sh) (free) with the commands 
   ```
   brew tap homebrew/cask-versions
-  brew install --cask --no-quarantine wine-staging
+  brew install --cask --no-quarantine wine@staging
   ```
 * or visit https://www.portingkit.com/ (also free)
 * or visit https://www.codeweavers.com/products/crossover-mac (commercial)

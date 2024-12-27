@@ -516,8 +516,9 @@ styles = {                    -- begin multiple lines
       }                       -- end style in line
    }                          -- end line
 }                             -- end multiple lines
+links = nil  -- no links here (see previous example for multiline links)
 for i=1,100 do
-   my_window:add_text(styles, true)
+   my_window:add_text(styles, true, links)
 end
 ```
 

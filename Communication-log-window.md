@@ -89,12 +89,13 @@ The channel capture miniwindow, through the magic of awesomeness, supports selec
 
 There is a function in the plugin called `storeFromOutside` that makes it easy to log arbitrary lines of colored text in the communication log window. You use it via the `CallPlugin()` access function (examples below). 
 
-`storeFromOutside` takes four arguments:
+`storeFromOutside` takes five arguments:
 
 1. the message you want to store in Aardwolf color code format
 2. (optional) the tab name or number to store it in
 3. (optional) true/false for controlling whether to timestamp the line (defaults to true if nil)
 4. (optional) true/false for whether to omit the line from the log file (defaults to false if nil)
+5. (optional) serialized links table for adding clickable links to the lines (use `serialize.save_simple(links_table)` to generate). See https://github.com/fiendish/aardwolfclientpackage/wiki/Easy-DIY-Miniwindows for how to structure the links table (it's the same).
 
 For documentation on `CallPlugin()`, see 
 http://mushclient.com/scripts/doc.php?function=CallPlugin

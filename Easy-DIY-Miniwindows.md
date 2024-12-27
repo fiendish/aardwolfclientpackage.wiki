@@ -204,7 +204,7 @@ Links structure:
 
 See example of use down below.
 
-This also accepts multiple lines at once either by embedding "\n" in your text string or nesting multiple stylerun tables in an enclosing table. (There are demos of this below.)
+This also accepts multiple lines at once either by embedding "\n" in your text string or nesting multiple stylerun tables in an enclosing table. If you do this, you will want to nest your links structure an additional layer to differentiate the lines there too. (There are demos of this below.)
 
 ## To clear the text contents of a ThemedTextWindow, call 
 
@@ -470,7 +470,18 @@ Added text doesn't have to be one line. You can include "\n" newlines too or use
 require "themed_miniwindows"
 my_window = ThemedTextWindow("testwindow", 200, 200, 200, 200, "Hello Hello", "center", false, true, true)
 for i=1,100 do
-   my_window:add_text("@w1234567890\n@R09876@G54321")  -- \n means new line
+   my_window:add_text(
+      "@w1234567890\n@R09876@G54321",  -- \n means new line
+      true,
+      {  -- an extra layer of table nesting allows links to be applied to individual lines
+         -- in this example only the second of the two lines add here will get links
+         {},
+         {
+            {label="First on line", start=1, stop=5, text="a='look';Execute(a)"},
+            {label="Second on line", start=6, stop=10, text="a='scan';Execute(a)"}
+         }
+      }
+   )
 end
 ```
 
@@ -506,7 +517,7 @@ styles = {                    -- begin multiple lines
    }                          -- end line
 }                             -- end multiple lines
 for i=1,100 do
-   my_window:add_text(styles)
+   my_window:add_text(styles, true)
 end
 ```
 

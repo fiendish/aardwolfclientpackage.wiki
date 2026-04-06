@@ -18,7 +18,7 @@ It will match on
 
     HELLO This is a pattern FROM THE FUTURE!!!
 
-Because zMUD's standard pattern format is sloppy and begins and ends with implicit `"*"`.
+Because zMUD's standard pattern format implicitly allows anything at the start and end.
 
 MUSHclient works differently. MUSHclient's standard pattern format has no implicit allowance for extra garbage outside of the pattern. In MUSHclient if you want to catch
 

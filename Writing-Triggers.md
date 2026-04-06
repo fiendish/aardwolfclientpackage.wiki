@@ -34,6 +34,10 @@ Then you would need to make your pattern something like
 
 Or switch to using [regular expressions](https://mushclient.com/scripts/doc.php?general=regexp), which are much more expressive.
 
+## I did that and it's still not firing when I test
+
+MUSHclient's `Test Trigger...` mechanism in the `Game` menu does not automatically put a line-break after the text you put into it, so if your trigger pattern doesn't end with an "allow anything" wildcard then it won't match, even though it may work on real MUD output. For the test to work properly, you need to explicitly complete the test line by either adding `\0A` or pressing `Ctrl+Enter` at the end of the line as indicated in the bottom right corner of the dialogue.
+
 ## How do I make multi-state triggers?
 
 See this forum post explaining how to translate the zMUD/CMUD multi-state trigger concept into MUSHclient triggers:

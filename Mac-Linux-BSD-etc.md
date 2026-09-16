@@ -24,10 +24,7 @@ Requirements:
  * A Mac or Linux PC with an x86 or Apple Silicon CPU from the last few decades (Macs from before 2007 cannot use Wine).
 
 If you have **macOS 10.15 or later (YES, THIS WORKS ON APPLE SILICON MACS)**:
-* **(my preferred way)** install with homebrew (https://brew.sh) (free) with the command 
-  ```
-  brew install --cask --no-quarantine wine@devel
-  ```
+* **(my preferred way)** extract `Wine CX.app` from [Wine-CX-26.3.0-macos-x86_64.tar.xz](https://github.com/fiendish/wine-cx-macos/releases/download/v26.3.0/Wine-CX-26.3.0-macos-x86_64.tar.xz) and drop it in your `Applications` folder.
 * or visit https://www.portingkit.com/ (also free)
 * or visit https://www.codeweavers.com/products/crossover-mac (commercial)
 

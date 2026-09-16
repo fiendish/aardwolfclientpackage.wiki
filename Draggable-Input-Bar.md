@@ -2,6 +2,10 @@
 
 The draggable input bar lets you move the command input area within your MUSHclient layout. It uses your input font and the current [[miniwindow color theme|Miniwindow-Color-Themes]]. This feature is part of the [[main output layout|Main-output-layout]] plugin.
 
+## Demo
+
+[demonstration](https://github.com/user-attachments/assets/c9b3942b-f260-4fa2-a7c1-f0c40ca532ac)
+
 ## Enable or disable the bar
 
 Type:
@@ -32,6 +36,4 @@ While attached, the bar follows changes to the main output area's position and w
 
 The dotted vertical line marks 80 characters. It is a visual guide, not an input limit.
 
-The bar uses your existing command-window height settings. If automatic resizing is enabled, it grows to show multiple lines and shrinks when fewer lines are needed, as shown in the video below. See the [[input bar resizing settings|FAQ#ok-i-tried-it-out-for-a-while-and-i-still-hate-that-the-input-bar-automatically-resizes-yes-i-know-im-wrong]].
-
-[demonstration](https://github.com/user-attachments/assets/c9b3942b-f260-4fa2-a7c1-f0c40ca532ac)
+The bar uses your existing command-window height settings. If automatic resizing is enabled, it grows to show multiple lines and shrinks when fewer lines are needed, as shown in the demo video. See the [[input bar resizing settings|FAQ#ok-i-tried-it-out-for-a-while-and-i-still-hate-that-the-input-bar-automatically-resizes-yes-i-know-im-wrong]].

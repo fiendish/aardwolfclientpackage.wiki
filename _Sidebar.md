@@ -21,6 +21,7 @@ Guide/FAQs
 * [[Changing the server address]]
 
 Featured Components
+* [[Draggable Input Bar]]
 * [[ASCII automap]]
 * [[Text Substitution (sub and gag)]]
 * [[GMCP driven world mapper]]

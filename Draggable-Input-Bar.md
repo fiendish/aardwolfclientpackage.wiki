@@ -34,4 +34,4 @@ The dotted vertical line marks 80 characters. It is a visual guide, not an input
 
 The bar uses your existing command-window height settings. If automatic resizing is enabled, it grows to show multiple lines and shrinks when fewer lines are needed, as shown in the video below. See the [[input bar resizing settings|FAQ#ok-i-tried-it-out-for-a-while-and-i-still-hate-that-the-input-bar-automatically-resizes-yes-i-know-im-wrong]].
 
-https://github.com/user-attachments/assets/89979de4-370f-4933-a147-0de54796d255
+[demonstration](https://github.com/user-attachments/assets/c9b3942b-f260-4fa2-a7c1-f0c40ca532ac)

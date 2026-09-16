@@ -18,7 +18,7 @@ When you first enable it, the bar appears below the main output area and matches
 
 ## Move the bar
 
-Hold **Alt** and drag.
+Hold **Alt** and drag it.
 
 This detaches the bar from the main output area. Its position is saved when you release it.
 

@@ -18,11 +18,11 @@ When you first enable it, the bar appears below the main output area and matches
 
 ## Move the bar
 
-Hold **Alt** and drag it.
+Hold ** Ctrl** and drag it.
 
 This detaches the bar from the main output area. Its position is saved when you release it.
 
-Without holding **Alt**, clicking places the text cursor, and dragging selects text as usual.
+Without holding **Ctrl**, clicking places the text cursor, and dragging selects text as usual.
 
 If the bar does not move, check whether your miniwindow layout is locked. See [[How do I lock/save/restore my layout?|Main-output-layout#how-do-i-locksaverestore-my-layout]].
 

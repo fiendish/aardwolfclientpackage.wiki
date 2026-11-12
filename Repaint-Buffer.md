@@ -27,7 +27,7 @@ If you're fine with using Redraw() given the described constraints, use that. If
 CallPlugin("abc1a0944ae4af7586ce88dc", "BufferedRepaint")
 ```
 
-Note: as of package version r2359 this is now built directly into MUSHclient and you can use:
+As of package version r2359 this is now built directly into MUSHclient and you can use:
 ```
 BufferedRepaint()
 ```
